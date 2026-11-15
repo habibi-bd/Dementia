@@ -1,0 +1,72 @@
+python -m venv alzh
+
+
+GSE16759-GPL8757_series_matrix.txt
+
+
+* GSE33000 f
+* GSE29378 f
+* GSE44770 f
+* GSE36980 f
+* GSE37263 f
+* GSE28146 f
+* GSE26927 f x no control label
+* GSE16759 f      platform
+* GSE15222 f
+* GSE6834 f
+* GSE5281 f
+* GSE1297 f
+* GSE4757 f
+
+
+GSE12685_series_matrix
+
+
+* GSE33000 
+* GSE29378 
+* GSE44770 
+* GSE36980 
+* GSE37263 
+* GSE28146 
+* GSE16759 
+* GSE15222 
+* GSE6834 
+* GSE5281 
+* GSE1297 
+* GSE4757 
+
+
+
+skipped
+GSE16759
+GSE15222
+
+
+
+
+Score = (0.6 × normalized_logFC_abs) + (0.4 × normalized_-log10_pvalue)
+
+Gene	logFC	-log10(p)	Score	Rank
+RAB3GAP2	12.56	31.90	0.98	1
+LRRC50	12.66	25.05	0.95	2
+NFAT5	13.12	18.91	0.92	3
+AMDHD1	12.57	22.86	0.91	4
+NKX6-2	11.73	22.27	0.88	5
+MGEA5	12.80	12.67	0.82	6
+SNAP25	2.61	8.18	0.65	7
+RGS4	2.43	8.41	0.64	8
+CALM1	2.48	3.62	0.58	9
+SERPINB6	3.46	1.99	0.55	10
+
+
+Rank,Machine & Deep Learning Top 10,Consensus Top 10 (self_algo2.py)
+1,CA10,ITPKB (Common)
+2,LSM4,GFAP (Common)
+3,PHYHD1 (Common),DUSP4 (Common)
+4,GFAP (Common),DGKG (Common)
+5,DGKG (Common),DUSP6
+6,DUSP4 (Common),NPTX2
+7,TSPAN7,BDNF
+8,ITPKB (Common),EGR1
+9,MAST3,GJA1
+10,TMEM158,PHYHD1 (Common)
