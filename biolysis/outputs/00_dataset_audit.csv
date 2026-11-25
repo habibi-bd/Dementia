@@ -1,0 +1,14 @@
+"gse","n_samples","n_probes","platform","n_regions","region_summary","n_disease_cols","disease_col","n_AD","n_Control"
+"GSE33000",624,39280,"GPL4372",1,"Prefrontal Cortex=624",1,"characteristics_ch2.3",310,157
+"GSE15222",363,24354,"GPL2700",4,"Other/Unspecified=182; Temporal Cortex=3; Prefrontal Cortex=40; Parietal Cortex=138",1,"description",176,186
+"GSE44770",230,39280,"GPL4372",1,"Prefrontal Cortex=230",0,"",0,0
+"GSE5281",161,54675,"GPL570",6,"Superior Frontal Gyrus=23; Primary Visual Cortex=23; Middle Temporal Gyrus=28; Entorhinal Cortex=22; Hippocampus=31; Posterior Cingulate=34",1,"title",87,74
+"GSE36980",80,33297,"GPL6244",3,"Prefrontal Cortex=18; Temporal Cortex=33; Hippocampus=29",0,"",0,0
+"GSE29378",63,48803,"GPL6947",1,"Hippocampus=63",1,"title",31,32
+"GSE6834",60,8688,"GPL4757",4,"Temporal Cortex=1; Cerebellum=20; Other/Unspecified=9; Brain (unspecified)=30",1,"title",40,30
+"GSE1297",31,22283,"GPL96",1,"Hippocampus=31",1,"description",22,9
+"GSE28146",30,54675,"GPL570",1,"Other/Unspecified=30",1,"description",22,8
+"GSE4757",20,54675,"GPL570",1,"Entorhinal Cortex=20",0,"",0,0
+"GSE37263",16,22011,"GPL5175",1,"Other/Unspecified=16",1,"source_name_ch1",8,8
+"GSE16759-GPL570",8,54675,"GPL570",1,"Parietal Cortex=8",0,"",0,0
+"GSE16759-GPL8757",8,940,"GPL8757",1,"Parietal Cortex=8",0,"",0,0

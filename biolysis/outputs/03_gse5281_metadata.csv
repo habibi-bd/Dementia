@@ -1,0 +1,162 @@
+"geo_accession","title","disease_state","brain_region","Sex:ch1","Age:ch1","Ethnicity:ch1","Genetic Variation:ch1","Cell Type:ch1"
+"GSM119615","EC control 1","Control","Entorhinal Cortex","male ","63 years","Caucasian ","None ","layer III neurons "
+"GSM119616","EC control 2","Control","Entorhinal Cortex","male ","85 years","Caucasian ","None ","layer III neurons "
+"GSM119617","EC control 3","Control","Entorhinal Cortex","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119618","EC control 4","Control","Entorhinal Cortex","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119619","EC control 5","Control","Entorhinal Cortex","female ","102 years","Caucasian ","None ","layer III neurons "
+"GSM119620","EC control 6","Control","Entorhinal Cortex","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119621","EC control 7","Control","Entorhinal Cortex","male ","76 years","Caucasian ","None ","layer III neurons "
+"GSM119622","EC control 8","Control","Entorhinal Cortex","male ","83 years","Caucasian ","None ","layer III neurons "
+"GSM119623","EC control 9","Control","Entorhinal Cortex","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119624","EC control 10","Control","Entorhinal Cortex","female ","88 years","Caucasian ","None ","layer III neurons "
+"GSM119625","EC control 11","Control","Entorhinal Cortex","female ","82 years","Caucasian ","None ","layer III neurons "
+"GSM119626","EC control 12","Control","Entorhinal Cortex","male ","69 years","Caucasian ","None ","layer III neurons "
+"GSM119627","EC control 13","Control","Entorhinal Cortex","male ","78 years","Caucasian ","None ","layer III neurons "
+"GSM119628","HIP control 1","Control","Hippocampus","male ","85 days","Caucasian ","None ","layer III neurons "
+"GSM119629","HIP control 2","Control","Hippocampus","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119630","HIP control 3","Control","Hippocampus","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119631","HIP control 4","Control","Hippocampus","female ","102 years","Caucasian ","None ","layer III neurons "
+"GSM119632","HIP control 5","Control","Hippocampus","male ","63 years","Caucasian ","None ","layer III neurons "
+"GSM119633","HIP control 6","Control","Hippocampus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119634","HIP control 7","Control","Hippocampus","male ","76 years","Caucasian ","None ","layer III neurons "
+"GSM119635","HIP control 8","Control","Hippocampus","male ","83 years","Caucasian ","None ","layer III neurons "
+"GSM119636","HIP control 9","Control","Hippocampus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119637","HIP control 10","Control","Hippocampus","female ","88 years","Caucasian ","None ","layer III neurons "
+"GSM119638","HIP control 11","Control","Hippocampus","female ","73 years","Caucasian ","None ","layer III neurons "
+"GSM119639","HIP control 12","Control","Hippocampus","male ","69 years","Caucasian ","None ","layer III neurons "
+"GSM119640","HIP control 13","Control","Hippocampus","male ","78 years","Caucasian ","None ","layer III neurons "
+"GSM119641","MTG control 1","Control","Medial Temporal Gyrus","male ","85 years","Caucasian ","None ","layer III neurons "
+"GSM119642","MTG control 2","Control","Medial Temporal Gyrus","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119643","MTG control 3","Control","Medial Temporal Gyrus","female ","102 years","Caucasian ","None ","layer III neurons "
+"GSM119644","MTG control 4","Control","Medial Temporal Gyrus","male ","63 years","Caucasian ","None ","layer III neurons "
+"GSM119645","MTG control 5","Control","Medial Temporal Gyrus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119646","MTG control 6","Control","Medial Temporal Gyrus","male ","83 years","Caucasian ","None ","layer III neurons "
+"GSM119647","MTG control 7","Control","Medial Temporal Gyrus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119648","MTG control 8","Control","Medial Temporal Gyrus","female ","88 years","Caucasian ","None ","layer III neurons "
+"GSM119649","MTG control 9","Control","Medial Temporal Gyrus","female ","82 years","Caucasian ","None ","layer III neurons "
+"GSM119650","MTG control 10","Control","Medial Temporal Gyrus","female ","73 years","Caucasian ","None ","layer III neurons "
+"GSM119651","MTG control 11","Control","Medial Temporal Gyrus","male ","69 years","Caucasian ","None ","layer III neurons "
+"GSM119652","MTG control 12","Control","Medial Temporal Gyrus","male ","78 years","Caucasian ","None ","layer III neurons "
+"GSM119653","PC control 1","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119654","PC control 2","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119655","PC control 3","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119656","PC control 4","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119657","PC control 5","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119658","PC control 6","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119659","PC control 7","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119660","PC control 8","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119661","PC control 9","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119662","PC control 10","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119663","PC control 11","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119664","PC control 12","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119665","PC control 13","Control","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM119666","SFG control 1","Control","Superior Frontal Gyrus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119667","SFG control 2","Control","Superior Frontal Gyrus","female ","88 years","Caucasian ","None ","layer III neurons "
+"GSM119668","SFG control 3","Control","Superior Frontal Gyrus","female ","82 years","Caucasian ","None ","layer III neurons "
+"GSM119669","SFG control 4","Control","Superior Frontal Gyrus","female ","73 years","Caucasian ","None ","layer III neurons "
+"GSM119670","SFG control 5","Control","Superior Frontal Gyrus","female ","102 years","Caucasian ","None ","layer III neurons "
+"GSM119671","SFG control 6","Control","Superior Frontal Gyrus","male ","63 years","Caucasian ","None ","layer III neurons "
+"GSM119672","SFG control 7","Control","Superior Frontal Gyrus","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119673","SFG control 8","Control","Superior Frontal Gyrus","male ","76 years","Caucasian ","None ","layer III neurons "
+"GSM119674","SFG control 9","Control","Superior Frontal Gyrus","male ","83 years","Caucasian ","None ","layer III neurons "
+"GSM119675","SFG control 10","Control","Superior Frontal Gyrus","male ","69 years","Caucasian ","None ","layer III neurons "
+"GSM119676","SFG control 11","Control","Superior Frontal Gyrus","male ","78 years","Caucasian ","None ","layer III neurons "
+"GSM119677","VCX control 1","Control","Primary Visual Cortex","male ","85 years","Caucasian ","None ","layer III neurons "
+"GSM119678","VCX control 2","Control","Primary Visual Cortex","male ","80 years","Caucasian ","None ","layer III neurons "
+"GSM119679","VCX control 3","Control","Primary Visual Cortex","male ","63 years","Caucasian ","None ","layer III neurons "
+"GSM119680","VCX control 4","Control","Primary Visual Cortex","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119681","VCX control 5","Control","Primary Visual Cortex","male ","76 years","Caucasian ","None ","layer III neurons "
+"GSM119682","VCX control 6","Control","Primary Visual Cortex","male ","83 years","Caucasian ","None ","layer III neurons "
+"GSM119683","VCX control 7","Control","Primary Visual Cortex","male ","79 years","Caucasian ","None ","layer III neurons "
+"GSM119684","VCX control 8","Control","Primary Visual Cortex","female ","88 years","Caucasian ","None ","layer III neurons "
+"GSM119685","VCX control 9","Control","Primary Visual Cortex","female ","82 years","Caucasian ","None ","layer III neurons "
+"GSM119686","VCX control 10","Control","Primary Visual Cortex","female ","73 years","Caucasian ","None ","layer III neurons "
+"GSM119687","VCX control 11","Control","Primary Visual Cortex","male ","69 years","Caucasian ","None ","layer III neurons "
+"GSM119688","VCX control 12","Control","Primary Visual Cortex","male ","78 years","Caucasian ","None ","layer III neurons "
+"GSM238763","EC_affected_1","AD","Entorhinal Cortex","female ","82 years","unknown ","None ","pyramidal neuron "
+"GSM238790","EC_affected_2","AD","Entorhinal Cortex","female ","86 years","unknown ","None ","pyramidal neuron "
+"GSM238791","EC_affected_3","AD","Entorhinal Cortex","female ","93 years","unknown ","None ","pyramidal neuron "
+"GSM238792","EC_affected_4","AD","Entorhinal Cortex","male ","84 years","unknown ","None ","pyramidal neuron "
+"GSM238793","EC_affected_5","AD","Entorhinal Cortex","female ","79 years","unknown ","None ","pyramidal neuron "
+"GSM238794","EC_affected_6","AD","Entorhinal Cortex","female ","78 years","unknown ","None ","pyramidal neuron "
+"GSM238795","EC_affected_7","AD","Entorhinal Cortex","female ","91 years","unknown ","None ","pyramidal neuron "
+"GSM238796","EC_affected_8","AD","Entorhinal Cortex",NA,NA,NA,NA,NA
+"GSM238797","EC_affected_9","AD","Entorhinal Cortex",NA,NA,NA,NA,NA
+"GSM238798","EC_affected_10","AD","Entorhinal Cortex","male ","80 years","unknown ","None ","pyramidal neuron "
+"GSM238799","HIP_affected_1","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238800","HIP_affected_2","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238801","HIP_affected_3","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238802","HIP_affected_4","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238803","HIP_affected_5","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238804","HIP_affected_6","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238805","HIP_affected_7","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238806","HIP_affected_8","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238807","HIP_affected_9","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238808","HIP_affected_10","AD","Hippocampus",NA,NA,NA,NA,NA
+"GSM238809","MTG_affected_1","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238810","MTG_affected_2","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238811","MTG_affected_3","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238812","MTG_affected_4","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238813","MTG_affected_5","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238815","MTG_affected_6","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238816","MTG_affected_7","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238817","MTG_affected_8","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238818","MTG_affected_9","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238819","MTG_affected_10","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238820","MTG_affected_11","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238821","MTG_affected_12","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238822","MTG_affected_13","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238823","MTG_affected_14","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238824","MTG_affected_15","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238825","MTG_affected_16","AD","Medial Temporal Gyrus",NA,NA,NA,NA,NA
+"GSM238826","PC_affected_1","AD","Posterior Cingulate",NA,NA,NA,NA,NA
+"GSM238827","PC_affected_2","AD","Posterior Cingulate","male ","81 years","unknown ","None ","pyramidal neuron "
+"GSM238834","PC_affected_3","AD","Posterior Cingulate","male ","78 years","unknown ","None ","pyramidal neuron "
+"GSM238835","PC_affected_4","AD","Posterior Cingulate","male ","75 years","unknown ","None ","pyramidal neuron "
+"GSM238837","PC_affected_5","AD","Posterior Cingulate","male ","68 years","unknown ","None ","pyramidal neuron "
+"GSM238838","PC_affected_6","AD","Posterior Cingulate","female ","70.8 years","unknown ","None ","pyramidal neuron "
+"GSM238839","PC_affected_7","AD","Posterior Cingulate","female ","85 years","unknown ","None ","pyramidal neuron "
+"GSM238840","PC_affected_8","AD","Posterior Cingulate","male ","79 years","unknown ","None ","pyramidal neuron "
+"GSM238841","PC_affected_9","AD","Posterior Cingulate","male ","88 years","unknown ","None ","pyramidal neuron "
+"GSM238842","SFG_affected_1","AD","Superior Frontal Gyrus","female ","73 years","unknown ","None ","pyramidal neuron "
+"GSM238843","SFG_affected_2","AD","Superior Frontal Gyrus","male ","81 years","unknown ","None ","pyramidal neuron "
+"GSM238844","SFG_affected_3","AD","Superior Frontal Gyrus","male ","72 years","unknown ","None ","pyramidal neuron "
+"GSM238845","SFG_affected_4","AD","Superior Frontal Gyrus","male ","75 years","unknown ","None ","pyramidal neuron "
+"GSM238846","SFG_affected_5","AD","Superior Frontal Gyrus","male ","78 years","unknown ","None ","pyramidal neuron "
+"GSM238847","SFG_affected_6","AD","Superior Frontal Gyrus","male ","75 years","unknown ","None ","pyramidal neuron "
+"GSM238848","SFG_affected_7","AD","Superior Frontal Gyrus","male ","87 years","unknown ","None ","pyramidal neuron "
+"GSM238851","SFG_affected_8","AD","Superior Frontal Gyrus","female ","95 years","unknown ","None ","pyramidal neuron "
+"GSM238854","SFG_affected_9","AD","Superior Frontal Gyrus","male ","68 years","unknown ","None ","pyramidal neuron "
+"GSM238855","SFG_affected_10","AD","Superior Frontal Gyrus","female ","95 years","unknown ","None ","pyramidal neuron "
+"GSM238856","SFG_affected_11","AD","Superior Frontal Gyrus","female ","70.8 years","unknown ","None ","pyramidal neuron "
+"GSM238857","SFG_affected_12","AD","Superior Frontal Gyrus","female ","85 years","unknown ","None ","pyramidal neuron "
+"GSM238858","SFG_affected_13","AD","Superior Frontal Gyrus","female ","83 years","unknown ","None ","pyramidal neuron "
+"GSM238860","SFG_affected_14","AD","Superior Frontal Gyrus","female ","77 years","unknown ","None ","pyramidal neuron "
+"GSM238861","SFG_affected_15","AD","Superior Frontal Gyrus","female ","83 years","unknown ","None ","pyramidal neuron "
+"GSM238862","SFG_affected_16","AD","Superior Frontal Gyrus","male ","68 years","unknown ","None ","pyramidal neuron "
+"GSM238863","SFG_affected_17","AD","Superior Frontal Gyrus","male ","79 years","unknown ","None ","pyramidal neuron "
+"GSM238864","SFG_affected_18","AD","Superior Frontal Gyrus","female ","82 years","unknown ","None ","pyramidal neuron "
+"GSM238865","SFG_affected_19","AD","Superior Frontal Gyrus",NA,NA,NA,NA,NA
+"GSM238867","SFG_affected_20","AD","Superior Frontal Gyrus",NA,NA,NA,NA,NA
+"GSM238868","SFG_affected_21","AD","Superior Frontal Gyrus",NA,NA,NA,NA,NA
+"GSM238870","SFG_affected_22","AD","Superior Frontal Gyrus",NA,NA,NA,NA,NA
+"GSM238871","SFG_affected_23","AD","Superior Frontal Gyrus",NA,NA,NA,NA,NA
+"GSM238872","VCX_affected_1","AD","Primary Visual Cortex","female ","73 years","unknown ","None ","pyramidal neuron "
+"GSM238873","VCX_affected_2","AD","Primary Visual Cortex","male ","81 years","unknown ","None ","pyramidal neuron "
+"GSM238874","VCX_affected_3","AD","Primary Visual Cortex","male ","75 years","unknown ","None ","pyramidal neuron "
+"GSM238875","VCX_affected_4","AD","Primary Visual Cortex","male ","78 years","unknown ","None ","pyramidal neuron "
+"GSM238877","VCX_affected_5","AD","Primary Visual Cortex","male ","75 years","unknown ","None ","pyramidal neuron "
+"GSM238941","VCX_affected_6","AD","Primary Visual Cortex","male ","87 years","unknown ","None ","pyramidal neuron "
+"GSM238942","VCX_affected_7","AD","Primary Visual Cortex","female ","95 years","unknown ","None ","pyramidal neuron "
+"GSM238943","VCX_affected_8","AD","Primary Visual Cortex","male ","68 years","unknown ","None ","pyramidal neuron "
+"GSM238944","VCX_affected_9","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238945","VCX_affected_10","AD","Primary Visual Cortex","female ","81.3 years","unknown ","None ","pyramidal neuron "
+"GSM238946","VCX_affected_11","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238947","VCX_affected_12","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238948","VCX_affected_13","AD","Primary Visual Cortex","male ","79 years","unknown ","None ","pyramidal neuron "
+"GSM238949","VCX_affected_14","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238951","VCX_affected_15","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238952","VCX_affected_16","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238953","VCX_affected_17","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238955","VCX_affected_18","AD","Primary Visual Cortex",NA,NA,NA,NA,NA
+"GSM238963","VCX_affected_19","AD","Primary Visual Cortex",NA,NA,NA,NA,NA

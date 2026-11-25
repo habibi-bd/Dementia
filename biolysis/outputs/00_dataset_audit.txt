@@ -1,0 +1,120 @@
+DATASET AUDIT SUMMARY
+=====================
+
+[GSE33000]
+  Samples      : 624
+  Probes       : 39280
+  Platform     : GPL4372
+  # Regions    : 1
+  Region detail: Prefrontal Cortex=624
+  Disease col  : characteristics_ch2.3
+  AD / Control : 310 / 157
+
+[GSE15222]
+  Samples      : 363
+  Probes       : 24354
+  Platform     : GPL2700
+  # Regions    : 4
+  Region detail: Other/Unspecified=182; Temporal Cortex=3; Prefrontal Cortex=40; Parietal Cortex=138
+  Disease col  : description
+  AD / Control : 176 / 186
+
+[GSE44770]
+  Samples      : 230
+  Probes       : 39280
+  Platform     : GPL4372
+  # Regions    : 1
+  Region detail: Prefrontal Cortex=230
+  Disease col  : 
+  AD / Control : 0 / 0
+
+[GSE5281]
+  Samples      : 161
+  Probes       : 54675
+  Platform     : GPL570
+  # Regions    : 6
+  Region detail: Superior Frontal Gyrus=23; Primary Visual Cortex=23; Middle Temporal Gyrus=28; Entorhinal Cortex=22; Hippocampus=31; Posterior Cingulate=34
+  Disease col  : title
+  AD / Control : 87 / 74
+
+[GSE36980]
+  Samples      : 80
+  Probes       : 33297
+  Platform     : GPL6244
+  # Regions    : 3
+  Region detail: Prefrontal Cortex=18; Temporal Cortex=33; Hippocampus=29
+  Disease col  : 
+  AD / Control : 0 / 0
+
+[GSE29378]
+  Samples      : 63
+  Probes       : 48803
+  Platform     : GPL6947
+  # Regions    : 1
+  Region detail: Hippocampus=63
+  Disease col  : title
+  AD / Control : 31 / 32
+
+[GSE6834]
+  Samples      : 60
+  Probes       : 8688
+  Platform     : GPL4757
+  # Regions    : 4
+  Region detail: Temporal Cortex=1; Cerebellum=20; Other/Unspecified=9; Brain (unspecified)=30
+  Disease col  : title
+  AD / Control : 40 / 30
+
+[GSE1297]
+  Samples      : 31
+  Probes       : 22283
+  Platform     : GPL96
+  # Regions    : 1
+  Region detail: Hippocampus=31
+  Disease col  : description
+  AD / Control : 22 / 9
+
+[GSE28146]
+  Samples      : 30
+  Probes       : 54675
+  Platform     : GPL570
+  # Regions    : 1
+  Region detail: Other/Unspecified=30
+  Disease col  : description
+  AD / Control : 22 / 8
+
+[GSE4757]
+  Samples      : 20
+  Probes       : 54675
+  Platform     : GPL570
+  # Regions    : 1
+  Region detail: Entorhinal Cortex=20
+  Disease col  : 
+  AD / Control : 0 / 0
+
+[GSE37263]
+  Samples      : 16
+  Probes       : 22011
+  Platform     : GPL5175
+  # Regions    : 1
+  Region detail: Other/Unspecified=16
+  Disease col  : source_name_ch1
+  AD / Control : 8 / 8
+
+[GSE16759-GPL570]
+  Samples      : 8
+  Probes       : 54675
+  Platform     : GPL570
+  # Regions    : 1
+  Region detail: Parietal Cortex=8
+  Disease col  : 
+  AD / Control : 0 / 0
+
+[GSE16759-GPL8757]
+  Samples      : 8
+  Probes       : 940
+  Platform     : GPL8757
+  # Regions    : 1
+  Region detail: Parietal Cortex=8
+  Disease col  : 
+  AD / Control : 0 / 0
+
