@@ -1,0 +1,291 @@
+\begin{thebibliography}{35}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Baker et~al.(2017)Baker, Chen, Norris, Revenko, MacLeod, and
+  Strickland]{baker2017plasminogen}
+Sarah~K. Baker, Zhuo Chen, Emily~H. Norris, Alexey~S. Revenko, A.~Robert
+  MacLeod, and Sidney Strickland.
+\newblock Plasminogen regulates amyloid-beta clearance and neuroinflammation in
+  a mouse model of alzheimer's disease.
+\newblock \emph{Journal of Clinical Investigation}, 127\penalty0 (8):\penalty0
+  3090--3102, 2017.
+\newblock \doi{10.1172/JCI91193}.
+
+\bibitem[Barrett et~al.(2013)Barrett, Wilhite, Ledoux, Evangelista, Kim,
+  Tomashevsky, Marshall, Phillippy, Sherman, and Holko]{barrett2013ncbi}
+Tanya Barrett, Stephen~E. Wilhite, Pierre Ledoux, Carlos Evangelista, Irene~F.
+  Kim, Maxim Tomashevsky, Kimberly~A. Marshall, Katherine~H. Phillippy,
+  Patti~M. Sherman, and Michelle~and\text{others} Holko.
+\newblock {NCBI} {GEO}: Archive for functional genomics data sets---update.
+\newblock \emph{Nucleic Acids Research}, 41\penalty0 (D1):\penalty0 D991--D995,
+  2013.
+\newblock \doi{10.1093/nar/gks1193}.
+
+\bibitem[Breiman(2001)]{breiman2001random}
+Leo Breiman.
+\newblock Random forests.
+\newblock \emph{Machine Learning}, 45\penalty0 (1):\penalty0 5--32, 2001.
+\newblock \doi{10.1023/A:1010933404324}.
+
+\bibitem[Breiman et~al.(1984)Breiman, Friedman, Olshen, and
+  Stone]{breiman1984classification}
+Leo Breiman, Jerome~H. Friedman, Richard~A. Olshen, and Charles~J. Stone.
+\newblock \emph{Classification and Regression Trees}.
+\newblock Wadsworth, 1984.
+
+\bibitem[Chen and Guestrin(2016)]{chen2016xgboost}
+Tianqi Chen and Carlos Guestrin.
+\newblock {XGBoost}: A scalable tree boosting system.
+\newblock In \emph{Proceedings of the 22nd ACM SIGKDD International Conference
+  on Knowledge Discovery and Data Mining}, pages 785--794, 2016.
+\newblock \doi{10.1145/2939672.2939785}.
+
+\bibitem[Cortes and Vapnik(1995)]{cortes1995support}
+Corinna Cortes and Vladimir Vapnik.
+\newblock Support-vector networks.
+\newblock \emph{Machine Learning}, 20\penalty0 (3):\penalty0 273--297, 1995.
+\newblock \doi{10.1007/BF00994018}.
+
+\bibitem[Cover and Hart(1967)]{cover1967nearest}
+Thomas Cover and Peter Hart.
+\newblock Nearest neighbor pattern classification.
+\newblock \emph{IEEE Transactions on Information Theory}, 13\penalty0
+  (1):\penalty0 21--27, 1967.
+\newblock \doi{10.1109/TIT.1967.1053964}.
+
+\bibitem[Fang et~al.(2023)Fang, Liu, and Peltz]{fang2023gseapy}
+Zhuoqing Fang, Xinyuan Liu, and Gary Peltz.
+\newblock {GSEApy}: A comprehensive package for performing gene set enrichment
+  analysis in {Python}.
+\newblock \emph{Bioinformatics}, 39\penalty0 (1):\penalty0 btac757, 2023.
+\newblock \doi{10.1093/bioinformatics/btac757}.
+
+\bibitem[Friedman(2001)]{friedman2001greedy}
+Jerome~H. Friedman.
+\newblock Greedy function approximation: A gradient boosting machine.
+\newblock \emph{Annals of Statistics}, 29\penalty0 (5):\penalty0 1189--1232,
+  2001.
+\newblock \doi{10.1214/aos/1013203451}.
+
+\bibitem[Gauthier et~al.(2021)Gauthier, Rosa-Neto, Morais, and
+  Webster]{gauthier2021world}
+Serge Gauthier, Pedro Rosa-Neto, Jos{\'e}~A. Morais, and Claire Webster.
+\newblock World alzheimer report 2021: Journey through the diagnosis of
+  dementia.
+\newblock \emph{Alzheimer's Disease International}, 2021.
+\newblock Abridged version available at
+  \url{https://www.alzint.org/u/Abridged-World-Alzheimer-Report-2021_Jan2022.pdf}.
+
+\bibitem[Hagberg et~al.(2008)Hagberg, Schult, and Swart]{hagberg2008exploring}
+Aric~A. Hagberg, Daniel~A. Schult, and Pieter~J. Swart.
+\newblock Exploring network structure, dynamics, and function using {NetworkX}.
+\newblock In \emph{Proceedings of the 7th Python in Science Conference
+  (SciPy)}, pages 11--15, 2008.
+
+\bibitem[Hosmer et~al.(2013)Hosmer, Lemeshow, and
+  Sturdivant]{hosmer2013applied}
+David~W. Hosmer, Stanley Lemeshow, and Rodney~X. Sturdivant.
+\newblock \emph{Applied Logistic Regression}.
+\newblock Wiley, 3rd edition, 2013.
+
+\bibitem[Ke et~al.(2017)Ke, Meng, Finley, Wang, Chen, Ma, Ye, and
+  Liu]{ke2017lightgbm}
+Guolin Ke, Qi~Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei
+  Ye, and Tie-Yan Liu.
+\newblock {LightGBM}: A highly efficient gradient boosting decision tree.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~30, pages 3146--3154, 2017.
+
+\bibitem[Knopman et~al.(2021)Knopman, Amieva, Petersen, Ch{\'e}telat, Holtzman,
+  Hyman, Nixon, and Jones]{knopman2021alzheimer}
+David~S. Knopman, H{\'e}l{\`e}ne Amieva, Ronald~C. Petersen, Ga{\"e}l
+  Ch{\'e}telat, David~M. Holtzman, Bradley~T. Hyman, Ralph~A. Nixon, and David
+  T.~W. Jones.
+\newblock Alzheimer disease.
+\newblock \emph{Nature Reviews Disease Primers}, 7:\penalty0 1--21, 2021.
+\newblock \doi{10.1038/s41572-021-00269-y}.
+
+\bibitem[Kolde et~al.(2012)Kolde, Laur, Adler, and Vilo]{kolde2012robust}
+Raivo Kolde, Sven Laur, Priit Adler, and Jaak Vilo.
+\newblock Robust rank aggregation for gene list integration and meta-analysis.
+\newblock \emph{Bioinformatics}, 28\penalty0 (4):\penalty0 573--580, 2012.
+\newblock \doi{10.1093/bioinformatics/btr709}.
+
+\bibitem[Kuleshov et~al.(2016)Kuleshov, Jones, Rouillard, Fernandez, Duan,
+  Wang, Koplev, Jenkins, Jagodnik, and Lachmann]{kuleshov2016enrichr}
+Maxim~V. Kuleshov, Matthew~R. Jones, Andrew~D. Rouillard, Nicolas~F. Fernandez,
+  Qiaonan Duan, Zichen Wang, Simon Koplev, Sherry~L. Jenkins, Kathleen~M.
+  Jagodnik, and Alexander~and\text{others} Lachmann.
+\newblock {Enrichr}: A comprehensive gene set enrichment analysis web server
+  2016 update.
+\newblock \emph{Nucleic Acids Research}, 44\penalty0 (W1):\penalty0 W90--W97,
+  2016.
+\newblock \doi{10.1093/nar/gkw377}.
+
+\bibitem[Langfelder and Horvath(2008)]{langfelder2008wgcna}
+Peter Langfelder and Steve Horvath.
+\newblock {WGCNA}: An {R} package for weighted correlation network analysis.
+\newblock \emph{BMC Bioinformatics}, 9:\penalty0 559, 2008.
+\newblock \doi{10.1186/1471-2105-9-559}.
+
+\bibitem[LeBlanc(2013)]{leblanc2013caspase}
+Andrea~C. LeBlanc.
+\newblock Caspase-6 as a novel early target in the treatment of alzheimer's
+  disease.
+\newblock \emph{Journal of Neurochemistry}, 127\penalty0 (5):\penalty0
+  607--618, 2013.
+\newblock \doi{10.1111/jnc.12439}.
+
+\bibitem[Liang et~al.(2008)Liang, Dunckley, Beach, Grover, Mastroeni, Walker,
+  Caselli, Kukull, McKeel, and Morris]{liang2008altered}
+Winnie~S. Liang, Travis Dunckley, Thomas~G. Beach, Annette Grover, Diego
+  Mastroeni, Douglas~G. Walker, Richard~J. Caselli, Walter~A. Kukull, Daniel
+  McKeel, and John C.~and\text{others} Morris.
+\newblock Altered neuronal gene expression in brain tissue from normal
+  (non-demented) humans varies with age and brain region: Implications for
+  alzheimer's disease.
+\newblock \emph{Neurobiology of Aging}, 29\penalty0 (12):\penalty0 1785--1795,
+  2008.
+\newblock \doi{10.1016/j.neurobiolaging.2007.04.021}.
+
+\bibitem[Long and Holtzman(2019)]{long2019alzheimer}
+Justin~M. Long and David~M. Holtzman.
+\newblock Alzheimer disease: An update on pathobiology and treatment
+  strategies.
+\newblock \emph{Cell}, 179\penalty0 (2):\penalty0 312--339, 2019.
+\newblock \doi{10.1016/j.cell.2019.09.001}.
+
+\bibitem[Markovinovic et~al.(2017)Markovinovic, Greig, Mart{\'\i}n-Guerrero,
+  Salam, Paillusson, and Miller]{markovinovic2017optineurin}
+Andrea Markovinovic, Jenny Greig, Sandra~M. Mart{\'\i}n-Guerrero, Saira Salam,
+  S{\'e}bastien Paillusson, and Christopher C.~J. Miller.
+\newblock Optineurin in amyotrophic lateral sclerosis and frontotemporal
+  dementia: A key player in autophagy and vesicle trafficking.
+\newblock \emph{Brain Research}, 1670:\penalty0 113--120, 2017.
+\newblock \doi{10.1016/j.brainres.2017.06.011}.
+
+\bibitem[Miller et~al.(2011)Miller, Cai, Langfelder, Geschwind, Kurian,
+  Salomon, and Horvath]{miller2011strategies}
+Jeremy~A. Miller, Chaochao Cai, Peter Langfelder, Daniel~H. Geschwind, Sunil~M.
+  Kurian, Daniel~R. Salomon, and Steve Horvath.
+\newblock Strategies for aggregating gene expression data: The {collapseRows}
+  {R} function.
+\newblock \emph{BMC Bioinformatics}, 12:\penalty0 322, 2011.
+\newblock \doi{10.1186/1471-2105-12-322}.
+
+\bibitem[Mostafavi et~al.(2018)Mostafavi, Gaiteri, Sullivan, White, Tasaki, Xu,
+  Taga, Klein, Patrick, and Komashko]{mostafavi2018systematic}
+Sara Mostafavi, Chris Gaiteri, Sarah~E. Sullivan, Charles~C. White, Shinya
+  Tasaki, Jishu Xu, Mariko Taga, Hans-Ulrich Klein, Ellis Patrick, and
+  Vitalina~and\text{others} Komashko.
+\newblock A molecular network of the aging human brain provides insights into
+  the pathology and cognitive decline of alzheimer's disease.
+\newblock \emph{Nature Neuroscience}, 21:\penalty0 811--819, 2018.
+\newblock \doi{10.1038/s41593-018-0154-9}.
+
+\bibitem[Patrick(2020)]{patrick2020conserved}
+Ellis~and\text{others} Patrick.
+\newblock Integrative genomics approach identifies conserved transcriptomic
+  networks in alzheimer's disease.
+\newblock \emph{Human Molecular Genetics}, 2020.
+\newblock \doi{10.1093/hmg/ddaa178}.
+\newblock PMID: 32803238.
+
+\bibitem[Penner et~al.(2016)Penner, Parrish, Hoang, Roth, Lubin, and
+  Barnes]{penner2016egr1}
+Michael~R. Penner, Rachel~R. Parrish, Linda~T. Hoang, Theodore~L. Roth,
+  Farah~D. Lubin, and Carol~A. Barnes.
+\newblock Age-related changes in {Egr1} transcription and {DNA} methylation in
+  the hippocampus.
+\newblock \emph{Neurobiology of Aging}, 39:\penalty0 130--137, 2016.
+\newblock \doi{10.1016/j.neurobiolaging.2015.12.005}.
+
+\bibitem[Raj et~al.(2018)Raj, Li, Wong, Humphrey, Wang, Ramdhani, Wang, Ng,
+  Gupta, and Haroutunian]{raj2021srrM2}
+Towfique Raj, Yang~I. Li, Gabriel Wong, Jack Humphrey, Minghui Wang, Srilakshmi
+  Ramdhani, Ying-Chih Wang, Bernard Ng, Ishaan Gupta, and
+  Vahram~and\text{others} Haroutunian.
+\newblock Integrative transcriptome analyses of the aging brain implicate
+  altered splicing in alzheimer's disease susceptibility.
+\newblock \emph{Nature Genetics}, 50:\penalty0 1584--1592, 2018.
+\newblock \doi{10.1038/s41588-018-0241-6}.
+\newblock SRRM2 splicing factor implicated in AD brain.
+
+\bibitem[Ritchie et~al.(2015)Ritchie, Phipson, Wu, Hu, Law, Shi, and
+  Smyth]{ritchie2015limma}
+Matthew~E. Ritchie, Belinda Phipson, Di~Wu, Yifang Hu, Charity~W. Law, Wei Shi,
+  and Gordon~K. Smyth.
+\newblock limma powers differential expression analyses for {RNA}-sequencing
+  and microarray studies.
+\newblock \emph{Nucleic Acids Research}, 43\penalty0 (7):\penalty0 e47, 2015.
+\newblock \doi{10.1093/nar/gkv007}.
+
+\bibitem[Rumelhart et~al.(1986)Rumelhart, Hinton, and
+  Williams]{rumelhart1986learning}
+David~E. Rumelhart, Geoffrey~E. Hinton, and Ronald~J. Williams.
+\newblock Learning representations by back-propagating errors.
+\newblock \emph{Nature}, 323:\penalty0 533--536, 1986.
+\newblock \doi{10.1038/323533a0}.
+
+\bibitem[Szklarczyk et~al.(2023)Szklarczyk, Kirsch, Koutrouli, Nastou,
+  Mehryary, Hachilif, Gable, Fang, Doncheva, and Pyysalo]{szklarczyk2023string}
+Damian Szklarczyk, Rebecca Kirsch, Mikaela Koutrouli, Katerina Nastou, Farrokh
+  Mehryary, Radja Hachilif, Annika~L. Gable, Tao Fang, Nadezhda~T. Doncheva,
+  and Sampo~and\text{others} Pyysalo.
+\newblock The {STRING} database in 2023: Protein--protein association networks
+  and functional enrichment analyses for any sequenced genome of interest.
+\newblock \emph{Nucleic Acids Research}, 51\penalty0 (D1):\penalty0 D638--D646,
+  2023.
+\newblock \doi{10.1093/nar/gkac1000}.
+
+\bibitem[Tibshirani(1996)]{tibshirani1996regression}
+Robert Tibshirani.
+\newblock Regression shrinkage and selection via the lasso.
+\newblock \emph{Journal of the Royal Statistical Society: Series B},
+  58\penalty0 (1):\penalty0 267--288, 1996.
+\newblock \doi{10.1111/j.2517-6161.1996.tb02080.x}.
+
+\bibitem[Wan et~al.(2020)Wan, Al-Ouran, Mangleburg, Perumal, Lee, Allison,
+  Swarup, Funk, Gaiteri, Allen, Wang, and He]{wan2019meta}
+Ying-Wooi Wan, Rami Al-Ouran, Carl~G. Mangleburg, Thanneer~M. Perumal, Tom~V.
+  Lee, Katherine Allison, Vivek Swarup, Cory~C. Funk, Chris Gaiteri, Mariet
+  Allen, Minghui Wang, and Zhandong~and\text{others} He.
+\newblock Meta-analysis of the alzheimer's disease human brain transcriptome
+  and functional dissection in mouse models.
+\newblock \emph{Cell Reports}, 32\penalty0 (2):\penalty0 107908, 2020.
+\newblock \doi{10.1016/j.celrep.2020.107908}.
+
+\bibitem[Wang(2025)]{wang2025reproducibility}
+X.~and\text{others} Wang.
+\newblock Improving reproducibility of differentially expressed genes in
+  single-cell transcriptomic studies of neurodegenerative diseases through
+  meta-analysis.
+\newblock \emph{Nature Communications}, 16:\penalty0 7436, 2025.
+\newblock \doi{10.1038/s41467-025-62579-z}.
+
+\bibitem[Zhang(2004)]{zhang2004optimality}
+Harry Zhang.
+\newblock The optimality of naive {Bayes}.
+\newblock In \emph{Proceedings of the Seventeenth International Florida
+  Artificial Intelligence Research Society Conference (FLAIRS)}, pages
+  562--567, 2004.
+
+\bibitem[Zhang(2023)]{zhang2023machine}
+Y.~and\text{others} Zhang.
+\newblock A systematic survey of machine learning and deep learning techniques
+  for alzheimer's disease diagnosis.
+\newblock \emph{Discover Computing}, 2023.
+\newblock \doi{10.1007/s10791-026-10698-6}.
+
+\bibitem[Zou and Hastie(2005)]{zou2005regularization}
+Hui Zou and Trevor Hastie.
+\newblock Regularization and variable selection via the elastic net.
+\newblock \emph{Journal of the Royal Statistical Society: Series B},
+  67\penalty0 (2):\penalty0 301--320, 2005.
+\newblock \doi{10.1111/j.1467-9868.2005.00503.x}.
+
+\end{thebibliography}

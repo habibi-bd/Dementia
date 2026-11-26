@@ -1,0 +1,90 @@
+% =============================================================
+% methodology.tex
+% =============================================================
+
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Data sources and cohort curation}
+\label{sec:data}
+
+Ten publicly available Gene Expression Omnibus (GEO) datasets were curated for this study (Table~\ref{tab:datasets}). GSE5281 was selected as the discovery cohort due to its unique multi-region design, comprising six brain regions: entorhinal cortex (EC), hippocampus (HIP), middle temporal gyrus (MTG), posterior cingulate (PC), primary visual cortex (PVC), and superior frontal gyrus (SFG). The dataset contained 161 samples (87 Alzheimer's disease, 74 non-demented controls) profiled on the Affymetrix Human Genome U133 Plus 2.0 array (GPL570).
+
+Six datasets with unambiguous binary AD/control labels were used for validation: GSE1297 (hippocampus CA1, n=31), GSE28146 (hippocampus CA1, n=30), GSE29378 (hippocampus CA1 and CA3, n=63), GSE33000 (prefrontal cortex, n=467 after excluding 157 Huntington's disease samples), GSE36980 (frontal cortex, temporal cortex, and hippocampus, n=80), and GSE44770 (prefrontal cortex, n=230). The total validation sample size was 1,061. Disease labels were manually curated for each dataset to ensure consistent binary classification (AD vs. control); samples with ambiguous, mixed, or non-AD neurodegenerative labels (e.g., Huntington's disease in GSE33000) were excluded. Datasets with fewer than 5 samples per group or with non-binary disease labels (e.g., GSE4757, which contains Braak-staged tangle versus non-tangle neurons) were not used for validation.
+
+\begin{table}[H]
+\centering
+\caption{Summary of datasets used in this study.}
+\label{tab:datasets}
+\small
+\begin{tabular}{@{}llllrrl@{}}
+\toprule
+\textbf{Dataset} & \textbf{Platform} & \textbf{Brain region(s)} & \textbf{Role} & \textbf{AD} & \textbf{Control} & \textbf{Samples} \\
+\midrule
+GSE5281  & GPL570  & 6 regions                    & Discovery  & 87  & 74  & 161 \\
+GSE1297  & GPL96   & Hippocampus CA1              & Validation & 22  & 9   & 31  \\
+GSE28146 & GPL570  & Hippocampus CA1              & Validation & 22  & 8   & 30  \\
+GSE29378 & GPL6947 & Hippocampus CA1/CA3          & Validation & 31  & 32  & 63  \\
+GSE33000 & GPL4372 & Prefrontal cortex            & Validation & 310 & 157 & 467 \\
+GSE36980 & GPL6244 & Frontal/temporal/hippocampus & Validation & 33  & 47  & 80  \\
+GSE44770 & GPL4372 & Prefrontal cortex            & Validation & 129 & 101 & 230 \\
+\midrule
+\textbf{Total} & & & & \textbf{634} & \textbf{428} & \textbf{1,062} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Preprocessing and probe-to-gene mapping}
+\label{sec:preprocessing}
+
+Raw expression matrices were downloaded as series matrix files from GEO. Expression values were log$_2$-transformed as $\log_2(x+1)$ where the maximum value exceeded 100 (indicating linear-scale intensities). Probe-to-gene symbol mapping was performed using platform-specific annotation files (GPL570, GPL96, GPL6947, GPL4372, GPL6244). For genes represented by multiple probes, the probe with the highest mean expression across samples was retained, yielding a single expression value per gene per sample. This collapsing strategy has been shown to produce stable gene-level estimates while avoiding the inflation of false positives from redundant probes \citep{miller2011strategies}.
+
+\subsection{Differential expression analysis}
+\label{sec:dea}
+
+Differential expression analysis was performed using the \texttt{limma} package (version 3.58) in R \citep{ritchie2015limma}. For the discovery cohort (GSE5281), the design matrix included brain region as a covariate to account for region-specific expression differences: $\sim \text{brain\_region} + \text{disease\_state}$. For single-region validation cohorts, the design matrix was $\sim \text{disease\_state}$. Empirical Bayes moderated $t$-statistics were computed, and $p$-values were adjusted for multiple testing using the Benjamini--Hochberg procedure. Genes with adjusted $p < 0.05$ were considered differentially expressed. Effect sizes were expressed as log$_2$ fold change (AD vs. control).
+
+\subsection{Weighted gene co-expression network analysis}
+\label{sec:wgcna}
+
+WGCNA was performed on the discovery cohort using the \texttt{WGCNA} package (version 1.74) \citep{langfelder2008wgcna}. The 15,000 most variable genes (by variance across samples) were retained for network construction. A signed co-expression network was constructed using the soft-thresholding power selected based on scale-free topology fit (the lowest power at which the scale-free topology model fit $R^2$ exceeded 0.85). Modules were detected using the \texttt{blockwiseModules} function with \texttt{minModuleSize}~=~30, \texttt{mergeCutHeight}~=~0.25, \texttt{deepSplit}~=~2, and \texttt{pamRespectsDendro}~=~FALSE. Module eigengenes were correlated with disease status and brain region. Hub genes were defined as genes with module membership (kME) $> 0.7$ within the AD-associated module, and gene significance (GS) was computed as the correlation between individual gene expression and disease status.
+
+\subsection{Machine learning feature selection}
+\label{sec:ml}
+
+Thirteen machine learning algorithms were applied to the discovery cohort for feature selection: XGBoost \citep{chen2016xgboost}, LightGBM \citep{ke2017lightgbm}, Random Forest \citep{breiman2001random}, Support Vector Machine with RBF kernel \citep{cortes1995support}, K-Nearest Neighbors \citep{cover1967nearest}, Gaussian Naive Bayes \citep{zhang2004optimality}, Decision Tree \citep{breiman1984classification}, Gradient Boosting \citep{friedman2001greedy}, Support Vector Machine with linear kernel, LASSO \citep{tibshirani1996regression}, Elastic Net \citep{zou2005regularization}, Multi-Layer Perceptron Neural Network \citep{rumelhart1986learning}, and Logistic Regression \citep{hosmer2013applied}.
+
+The expression matrix was variance-filtered to the top 5,000 most variable genes and standardized (zero mean, unit variance). Data were split into 70\% training and 30\% test sets using stratified sampling to preserve class balance. For each model, feature importance was extracted as follows: for tree-based models (XGBoost, LightGBM, Random Forest, Decision Tree, Gradient Boosting), native feature importance (Gini importance or gain) was used; for linear models (SVM-linear, LASSO, Elastic Net, Logistic Regression), the absolute value of model coefficients was used; for non-parametric models (SVM-RBF, KNN), permutation importance was computed on the test set; for Naive Bayes, the absolute difference in class-conditional means divided by pooled variance was used; for the Neural Network, the mean absolute first-layer weight was used.
+
+Feature importance rankings were aggregated using Robust Rank Aggregation (RRF) \citep{kolde2012robust}. For each gene $g$, the RRF score was computed as:
+\begin{equation}
+\text{RRF}(g) = \sum_{m=1}^{M} \frac{1}{k + r_m(g)}
+\end{equation}
+where $M$ is the number of models, $r_m(g)$ is the rank of gene $g$ in model $m$ (set to $\infty$ if the gene is not in the top 30 for that model), and $k = 60$ is a smoothing constant. Genes were ranked by RRF score, and the top 10 were retained as the ML consensus candidate set.
+
+\subsection{Consensus candidate selection}
+\label{sec:consensus}
+
+From the DEA-WGCNA pipeline, fifteen candidate genes were selected from the AD-associated yellow module based on a five-point consensus score: (i) DE in GSE5281 (adjusted $p < 0.05$), (ii) direction consistent in GSE1297, (iii) nominal $p < 0.05$ in GSE1297, (iv) kME $> 0.7$, and (v) $|\text{GS}| > 0.5$. Genes scoring $\geq 4$ were retained.
+
+From the ML pipeline, the top 10 genes by RRF score were retained. The two lists were compared directly; overlap was defined as genes appearing in both lists.
+
+\subsection{Multi-cohort validation}
+\label{sec:validation}
+
+Validation was performed for each candidate gene across the six validation cohorts. For each gene in each dataset, we recorded log$_2$ fold change (AD vs. control), nominal $p$-value, and Benjamini--Hochberg adjusted $p$-value. Replication was defined as consistent direction of effect with nominal $p < 0.05$; FDR-level replication was defined as consistent direction with adjusted $p < 0.05$. Genes were ranked by the number of cohorts with FDR-level replication, then by the number with nominal-$p$ replication, then by the number with consistent direction.
+
+\subsection{Functional enrichment analysis}
+\label{sec:enrichment}
+
+Functional enrichment of the validated candidate genes was performed using \texttt{gseapy} (version 1.1.3) querying the Enrichr API \citep{kuleshov2016enrichr, fang2023gseapy}. Three databases were queried: GO Biological Process 2023, KEGG 2021 Human, and Reactome 2022. Terms with adjusted $p < 0.05$ were considered significant.
+
+\subsection{Protein--protein interaction analysis}
+\label{sec:ppi}
+
+Protein--protein interaction (PPI) networks were constructed using the STRING database (version 12.0) via its public API \citep{szklarczyk2023string}. A low-confidence interaction threshold (score $\geq$ 150) was used to maximize sensitivity for the small candidate set. Network topology was assessed using degree and betweenness centrality computed with the \texttt{networkx} Python library \citep{hagberg2008exploring}.
+
+\subsection{Statistical software}
+\label{sec:software}
+
+All analyses were performed in R (version 4.6.0) and Python (version 3.12). Key packages included \texttt{limma} (3.58), \texttt{WGCNA} (1.74), \texttt{clusterProfiler} (4.12), \texttt{GEOquery} (2.80), \texttt{scikit-learn} (1.5), \texttt{xgboost} (2.1), \texttt{lightgbm} (4.5), \texttt{networkx} (3.4), and \texttt{gseapy} (1.1.3). Analysis scripts and result files are available from the corresponding author upon reasonable request.

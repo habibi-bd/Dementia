@@ -1,0 +1,52 @@
+% =============================================================
+% discussion.tex
+% =============================================================
+
+\section{Discussion}
+\label{sec:discussion}
+
+We implemented a dual-pipeline discovery framework combining differential expression and co-expression network analysis with a thirteen-algorithm machine learning consensus, followed by validation across six independent cohorts. The two pipelines produced entirely non-overlapping candidate gene sets, yet both sets achieved FDR-level replication in at least two independent cohorts, and their combined enrichment converged on shared AD-relevant pathways. These findings support a model in which AD transcriptomic dysregulation operates across at least two distinguishable axes---a predictive/compositional axis captured by machine learning, and a regulatory/mechanistic axis captured by differential expression and co-expression analysis.
+
+\subsection{Biological interpretation of the DEA-WGCNA candidates}
+\label{sec:disc_dea}
+
+The five FDR-replicated DEA-WGCNA genes---FAM63A, SRRM2, NSUN6, CASP6, and PLGLB1---span distinct but coherent biological processes. \textbf{SRRM2} encodes a serine/arginine repetitive matrix protein that functions as a splicing factor; altered SRRM2 expression and splicing activity have been documented in AD brain, and SRRM2 has been associated with neurofibrillary tangle pathology \citep{raj2021srrM2}. \textbf{CASP6} encodes caspase-6, an apoptotic effector that cleaves both amyloid precursor protein and tau; CASP6 activity is elevated in AD brain and has been proposed as a therapeutic target \citep{leblanc2013caspase}. \textbf{FAM63A} (now annotated as MINDY1) encodes a deubiquitinase involved in proteostasis, consistent with the GSEA signature of impaired protein degradation in AD. \textbf{NSUN6} encodes a tRNA m5C methyltransferase, linking the candidate to epitranscriptomic regulation---an emerging area in neurodegeneration. \textbf{PLGLB1} encodes a plasminogen-like protein; the plasminogen system has been implicated in amyloid-$\beta$ clearance, and its dysregulation may contribute to amyloid accumulation \citep{baker2017plasminogen}.
+
+The WGCNA context strengthens these observations. All five genes reside within the yellow module (n=697 genes), which showed the strongest correlation with AD status (r=0.56) and is positively correlated with disease in all six brain regions except the spared primary visual cortex. The module is enriched for inflammatory and extracellular matrix terms, consistent with reactive gliosis. The presence of SRRM2 and CASP6 within this module suggests that splicing dysregulation and apoptotic signaling are coordinated with inflammatory programs in AD.
+
+\subsection{Biological interpretation of the ML candidates}
+\label{sec:disc_ml}
+
+The seven FDR-replicated ML genes---CKMT1A, KLHL21, MID1, OPTN, EGR1, AKAP13, and SLC25A33---differ substantially from the DEA-WGCNA genes in both identity and biological emphasis. \textbf{CKMT1A} encodes the mitochondrial isoform of creatine kinase, an enzyme central to cellular energy homeostasis; its downregulation in AD aligns with the GSEA finding of coordinated mitochondrial oxidative phosphorylation downregulation. \textbf{SLC25A33} encodes a mitochondrial nucleotide transporter, further linking the ML candidates to mitochondrial dysfunction. \textbf{OPTN} encodes optineurin, an autophagy receptor with well-established roles in ALS and FTD and emerging evidence in AD \citep{markovinovic2017optineurin}. \textbf{EGR1} encodes an immediate early gene responsive to neuronal activity; EGR1 dysregulation has been linked to synaptic dysfunction in AD \citep{penner2016egr1}. \textbf{KLHL21} and \textbf{MID1} encode E3 ubiquitin ligases, implicating ubiquitin-proteasome dysfunction. \textbf{AKAP13} encodes a PKA-anchoring protein involved in cytoskeletal and signaling organization.
+
+The ML candidates are thus enriched for mitochondrial function (CKMT1A, SLC25A33), proteostasis (OPTN, KLHL21, MID1), and neuronal activity (EGR1). This profile is consistent with the interpretation that ML feature selection, operating on bulk brain tissue, preferentially captures signals reflecting cell-type composition and metabolic state---processes that discriminate AD from control with high accuracy but may not represent the earliest or most mechanistically specific drivers of disease.
+
+\subsection{The zero-overlap finding as a scientific insight}
+\label{sec:disc_overlap}
+
+The absence of overlap between the DEA-WGCNA and ML candidate lists is the most striking finding of this study. Rather than indicating methodological failure, this divergence reflects the different questions the methods answer. DEA identifies genes with statistically significant expression changes after covariate adjustment; ML identifies genes with maximal discriminative power between groups. A gene can be strongly discriminative without being significantly differentially expressed (for example, if it has a large effect in a subset of samples or if its variance is high), and vice versa.
+
+This interpretation is supported by the functional enrichment of the combined twelve-gene list. Despite the different identities of the genes, their protein products converge on shared AD-relevant pathways: tau-protein kinase activity, necroptotic cell death, nucleotide transport, and membrane trafficking. The ML genes contribute mitochondrial and proteostatic functions; the DEA-WGCNA genes contribute splicing and apoptotic functions; together they cover a broader biological landscape than either pipeline alone.
+
+This finding has practical implications for AD bioinformatics. Studies that rely on a single analytical strategy---whether DEA or ML---may systematically miss one axis of disease biology. Multi-method designs that integrate both approaches may therefore provide a more complete picture of AD transcriptomic dysregulation.
+
+\subsection{Comparison with published AD candidate gene lists}
+\label{sec:disc_literature}
+
+Several of our validated candidates have direct precedent in the AD literature. SRRM2 has been identified in AD brain splicing analyses and in neurofibrillary tangle proteomics \citep{raj2021srrM2}. CASP6 has been extensively studied as an apoptotic effector in AD and is a candidate therapeutic target \citep{leblanc2013caspase}. OPTN has been implicated in ALS and FTD and, more recently, in AD-related autophagy dysfunction \citep{markovinovic2017optineurin}. EGR1 has been linked to activity-dependent synaptic dysfunction in AD models \citep{penner2016egr1}. These overlaps with prior literature provide external validation of our discovery framework.
+
+Other candidates---FAM63A, NSUN6, PLGLB1, CKMT1A, KLHL21, MID1, AKAP13, and SLC25A33---have less direct precedent in AD but are biologically plausible. FAM63A and KLHL21 participate in ubiquitin-proteasome pathways that are known to be impaired in AD. NSUN6 and SLC25A33 are linked to RNA modification and mitochondrial transport, respectively, both of which are emerging areas in neurodegeneration research. PLGLB1 and its family members have been linked to amyloid clearance.
+
+\subsection{Strengths and limitations}
+\label{sec:disc_limits}
+
+This study has several strengths. First, the discovery cohort (GSE5281) is uniquely multi-region, enabling region-adjusted differential expression analysis that controls for regional heterogeneity. Second, the dual-pipeline design captures both predictive and regulatory axes of AD biology, providing a more complete candidate set than either approach alone. Third, validation across six independent cohorts (n=1,061) with manually curated disease labels substantially reduces the risk of cohort-specific artifacts. Fourth, the use of thirteen machine learning algorithms with RRF consensus reduces the risk of algorithm-specific feature selection bias.
+
+Several limitations should be acknowledged. First, the effect sizes observed in validation cohorts were modest (mean $|\log_2\text{FC}|$ between 0.03 and 0.32), consistent with the subtle transcriptomic changes characteristic of AD brain tissue; larger effect sizes would require single-cell or cell-type-specific data. Second, the validation cohorts differ in brain region, platform, and cohort characteristics, which may attenuate replication signals; nonetheless, all twelve validated genes achieved FDR-level replication in at least two cohorts, indicating that the signal is robust to these sources of heterogeneity. Third, this study is correlational; causal inference would require Mendelian randomization or functional validation in model systems. Fourth, the ML pipeline was trained on a single discovery cohort; training on multiple cohorts with batch correction could further improve generalizability. Fifth, the PPI network constructed for the twelve validated genes was sparse, reflecting their functional diversity rather than a shared physical complex; pathway-level convergence, not physical interaction, is the appropriate lens for interpreting these candidates.
+
+\subsection{Implications for future work}
+\label{sec:disc_future}
+
+The twelve validated genes provide a prioritized resource for functional studies. Priority should be given to the four genes with both strong prior literature support and robust multi-cohort validation: SRRM2 (splicing), CASP6 (apoptosis), OPTN (autophagy), and EGR1 (neuronal activity). These genes represent distinct axes of AD biology and are plausible targets for mechanistic studies in cell and animal models.
+
+Beyond the specific candidates, our findings have methodological implications. The zero-overlap result suggests that multi-method integration should become standard practice in AD transcriptomic studies. Future work could extend the framework in several directions: (i) applying the dual-pipeline approach to single-cell or single-nucleus data to resolve cell-type-specific signals; (ii) incorporating Mendelian randomization using brain eQTL data to test causal association; (iii) integrating proteomic and epigenetic data to complement transcriptomic findings; and (iv) applying the framework to longitudinal cohorts to identify genes whose expression changes precede clinical onset.

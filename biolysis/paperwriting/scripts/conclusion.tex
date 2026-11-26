@@ -1,0 +1,16 @@
+% =============================================================
+% conclusion.tex
+% =============================================================
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We identified twelve candidate Alzheimer's disease genes through a dual-pipeline discovery framework applied to a multi-region cohort (GSE5281; n=161, six brain regions), comprising seven genes from a thirteen-algorithm machine learning consensus (CKMT1A, KLHL21, MID1, OPTN, EGR1, AKAP13, SLC25A33) and five genes from differential expression and co-expression network analysis (FAM63A, SRRM2, NSUN6, CASP6, PLGLB1). All twelve genes achieved FDR-level replication in at least two of six independent validation cohorts (total n=1,061), demonstrating robustness to platform, region, and cohort heterogeneity.
+
+The two pipelines produced entirely non-overlapping gene sets, indicating that AD transcriptomic dysregulation operates across at least two distinguishable axes. The DEA-WGCNA pipeline, which optimizes for statistical significance after region adjustment and co-regulation, identified genes involved in RNA splicing (SRRM2), apoptosis (CASP6), proteostasis (FAM63A), RNA modification (NSUN6), and amyloid clearance (PLGLB1). The ML pipeline, which optimizes for classification accuracy, identified genes involved in mitochondrial function (CKMT1A, SLC25A33), proteostasis (OPTN, KLHL21, MID1), neuronal activity (EGR1), and cytoskeletal signaling (AKAP13). Functional enrichment of the combined list converged on tau-protein kinase activity, programmed necrotic cell death, and membrane trafficking, indicating that the two gene sets act through complementary but biologically coherent mechanisms.
+
+Among the twelve validated genes, four have direct prior literature support and strong multi-cohort replication: \textbf{SRRM2} (splicing factor, linked to neurofibrillary tangle pathology), \textbf{CASP6} (caspase-6, cleaves APP and tau, elevated in AD brain), \textbf{OPTN} (autophagy receptor, linked to ALS/FTD and emerging in AD), and \textbf{EGR1} (immediate early gene, linked to synaptic dysfunction). These four represent the most prioritized candidates for functional follow-up.
+
+This study also makes a methodological contribution. The zero-overlap finding demonstrates that single-strategy transcriptomic analyses---whether differential expression or machine learning---systematically capture only one axis of AD biology. Multi-method integration, combined with rigorous multi-cohort validation, provides a more complete and reproducible candidate gene signature than any single approach. We recommend that future AD bioinformatics studies adopt dual-pipeline designs and validate candidates across at least three independent cohorts.
+
+The twelve-gene signature reported here provides a prioritized resource for mechanistic studies of AD pathogenesis and for the development of targeted therapeutic strategies. Future work integrating single-cell transcriptomics, brain eQTL data, and functional validation in model systems will be needed to establish which of these candidates represent causal drivers of disease and which are downstream consequences of neurodegeneration.

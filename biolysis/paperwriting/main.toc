@@ -1,0 +1,33 @@
+\contentsline {section}{\numberline {1}Introduction}{3}{section.1}%
+\contentsline {section}{\numberline {2}Methods}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Data sources and cohort curation}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Preprocessing and probe-to-gene mapping}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Differential expression analysis}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Weighted gene co-expression network analysis}{6}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Machine learning feature selection}{6}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Consensus candidate selection}{7}{subsection.2.6}%
+\contentsline {subsection}{\numberline {2.7}Multi-cohort validation}{7}{subsection.2.7}%
+\contentsline {subsection}{\numberline {2.8}Functional enrichment analysis}{7}{subsection.2.8}%
+\contentsline {subsection}{\numberline {2.9}Protein--protein interaction analysis}{7}{subsection.2.9}%
+\contentsline {subsection}{\numberline {2.10}Statistical software}{7}{subsection.2.10}%
+\contentsline {section}{\numberline {3}Results}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Discovery cohort composition and differential expression}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Transcriptomic structure and quality assessment}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Pathway and functional enrichment of differentially expressed genes}{11}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Co-expression network analysis identifies AD-associated modules}{13}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Consensus scoring identifies ten DEA-WGCNA candidate genes}{16}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Machine learning consensus identifies ten predictive candidates}{18}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}The two pipelines identify non-overlapping gene sets}{18}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}Multi-cohort validation of DEA-WGCNA candidates}{19}{subsection.3.8}%
+\contentsline {subsection}{\numberline {3.9}Multi-cohort validation of ML candidates}{20}{subsection.3.9}%
+\contentsline {subsection}{\numberline {3.10}Functional convergence of the twelve validated candidates}{21}{subsection.3.10}%
+\contentsline {subsection}{\numberline {3.11}Protein--protein interaction network of validated candidates}{22}{subsection.3.11}%
+\contentsline {subsection}{\numberline {3.12}Summary of validated candidate genes}{23}{subsection.3.12}%
+\contentsline {section}{\numberline {4}Discussion}{24}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Biological interpretation of the DEA-WGCNA candidates}{24}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Biological interpretation of the ML candidates}{25}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}The zero-overlap finding as a scientific insight}{25}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Comparison with published AD candidate gene lists}{26}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Strengths and limitations}{26}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Implications for future work}{27}{subsection.4.6}%
+\contentsline {section}{\numberline {5}Conclusion}{27}{section.5}%

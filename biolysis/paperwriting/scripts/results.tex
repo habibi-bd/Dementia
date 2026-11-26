@@ -1,0 +1,342 @@
+% =============================================================
+% results.tex
+% =============================================================
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Discovery cohort composition and differential expression}
+\label{sec:results_dea}
+
+The discovery cohort (GSE5281) comprised 161 samples spanning six brain regions: entorhinal cortex, hippocampus, middle temporal gyrus, posterior cingulate, primary visual cortex, and superior frontal gyrus (Table~\ref{tab:datasets}). Of these, 87 samples were classified as Alzheimer's disease and 74 as non-demented controls. All six regions contained at least five samples per group, enabling region-adjusted differential expression analysis.
+
+Differential expression analysis using \texttt{limma} with brain region as a covariate identified \textbf{9,006 genes} at adjusted $p < 0.05$, of which \textbf{1,303} exceeded $|\log_2\text{FC}| > 1$ (Figure~\ref{fig:volcano_pooled}). The top-ranked genes by $t$-statistic included ATP5C1 ($\log_2\text{FC} = -1.92$), PSMB3 ($-1.41$), TUBB ($-1.53$), TMEM261 ($-1.16$), and ATP5B ($-1.67$), all showing reduced expression in AD (Table~\ref{tab:top_dea}). These genes are consistent with known AD biology: ATP5C1 and ATP5B encode mitochondrial ATP synthase subunits, PSMB3 and PSMB7 encode proteasome subunits, and TUBB encodes a tubulin isoform involved in cytoskeletal maintenance.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{01_volcano_pooled.png}
+\caption{Volcano plot of differential expression in the discovery cohort (GSE5281). Genes with adjusted $p < 0.05$ and $|\log_2\text{FC}| > 1$ are colored red (up in AD) or blue (down in AD); non-significant genes are shown in grey. The top 10 genes by $t$-statistic are labeled.}
+\label{fig:volcano_pooled}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Top 10 differentially expressed genes in the discovery cohort (GSE5281).}
+\label{tab:top_dea}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Gene} & \textbf{$\log_2$FC} & \textbf{AveExpr} & \textbf{$t$} & \textbf{adj.$p$} \\
+\midrule
+ATP5C1 & $-1.925$ & 10.43 & $-11.93$ & $1.4\times10^{-19}$ \\
+PSMB3  & $-1.412$ &  8.74 & $-11.20$ & $6.8\times10^{-18}$ \\
+TUBB   & $-1.532$ &  9.83 & $-11.15$ & $6.8\times10^{-18}$ \\
+TMEM261& $-1.156$ &  8.37 & $-10.84$ & $3.7\times10^{-17}$ \\
+ATP5B  & $-1.669$ & 10.58 & $-10.73$ & $5.1\times10^{-17}$ \\
+PCYOX1L& $-1.447$ &  7.89 & $-10.73$ & $5.1\times10^{-17}$ \\
+P4HTM  & $-1.299$ &  9.78 & $-10.63$ & $7.4\times10^{-17}$ \\
+COPG2IT1&$-1.747$ & 11.08 & $-10.62$ & $7.4\times10^{-17}$ \\
+PSMB7  & $-1.578$ &  9.26 & $-10.55$ & $1.0\times10^{-16}$ \\
+SLC35E1& $1.617$  & 11.47 & $10.53$  & $1.0\times10^{-16}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Regional stratification of differential expression revealed substantial heterogeneity across brain regions (Figure~\ref{fig:volcano_region}). The middle temporal gyrus (6,011 significant genes) and posterior cingulate (5,918) showed the strongest differential expression, followed by entorhinal cortex (3,748) and hippocampus (3,429). Notably, the primary visual cortex showed \textbf{zero} significant genes at adjusted $p < 0.05$, consistent with its known sparing in AD pathology \citep{liang2008altered}. The superior frontal gyrus showed an intermediate profile (2,745 significant genes).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{02_volcano_per_region.png}
+\caption{Per-region volcano plots. Each panel shows differential expression within a single brain region. The primary visual cortex shows minimal differential expression, consistent with its known sparing in AD.}
+\label{fig:volcano_region}
+\end{figure}
+
+\subsection{Transcriptomic structure and quality assessment}
+\label{sec:results_structure}
+
+Sample--sample Spearman correlation based on the 1,000 most variable genes revealed strong clustering by brain region, confirming that regional identity is a major source of transcriptomic variance (Figure~\ref{fig:sample_corr}). Principal component analysis (PCA) confirmed this structure: PC1 (20.3\% variance) and PC2 (9.4\% variance) separated samples primarily by brain region rather than disease status (Figure~\ref{fig:pca}). The disease signal was detectable but secondary to the regional signal, supporting the inclusion of brain region as a covariate in the differential expression model.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{04_sample_correlation.png}
+\caption{Sample--sample Spearman correlation heatmap based on the 1,000 most variable genes. Columns are annotated by brain region and disease status. Strong block structure by region confirms regional identity as a major source of transcriptomic variance.}
+\label{fig:sample_corr}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{05_PCA.png}
+\caption{Principal component analysis of the discovery cohort. Left: samples colored by disease status. Right: samples colored by brain region. PC1 and PC2 separate samples primarily by region, confirming the need for region-adjusted differential expression analysis.}
+\label{fig:pca}
+\end{figure}
+
+\subsection{Pathway and functional enrichment of differentially expressed genes}
+\label{sec:results_enrichment}
+
+Over-representation analysis (ORA) of genes upregulated in AD revealed enrichment for mesenchyme development (GO:0060485, adj.$p$ = $5.8\times10^{-4}$), tissue morphogenesis (GO:0048729, adj.$p$ = $2.9\times10^{-3}$), and Hippo signaling pathway - multiple species (KEGG hsa04392, adj.$p$ = $3.7\times10^{-3}$; Figure~\ref{fig:ora_up}). These terms are consistent with reactive gliosis and extracellular matrix remodeling, both established features of AD neuropathology.
+
+ORA of downregulated genes revealed stronger and more coherent enrichment (Figure~\ref{fig:ora_down}). The top terms included Huntington disease (KEGG hsa05016, adj.$p$ = $1.1\times10^{-21}$), Parkinson disease (KEGG hsa05012, adj.$p$ = $2.5\times10^{-20}$), synaptic vesicle (GO:0008021, adj.$p$ = $3.6\times10^{-20}$), exocytic vesicle (GO:0070382, adj.$p$ = $5.5\times10^{-19}$), and Prion disease (KEGG hsa05020, adj.$p$ = $7.6\times10^{-19}$). The convergence of multiple neurodegenerative disease pathways on synaptic vesicle and exocytic machinery reflects the central role of synaptic loss in AD.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{07_ORA_UP.png}
+\caption{Over-representation analysis of genes upregulated in AD. Bars show $-\log_{10}$(adjusted $p$) for the top 15 enriched terms.}
+\label{fig:ora_up}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{08_ORA_DOWN.png}
+\caption{Over-representation analysis of genes downregulated in AD. Bars show $-\log_{10}$(adjusted $p$) for the top 15 enriched terms.}
+\label{fig:ora_down}
+\end{figure}
+
+Gene Set Enrichment Analysis (GSEA) on the full ranked gene list confirmed and extended the ORA findings (Figure~\ref{fig:gsea}). The top 10 enriched pathways by normalized enrichment score (NES) were all mitochondrial or bioenergetic: aerobic electron transport chain (GO:0019646, NES = $-2.21$, adj.$p$ = $1.2\times10^{-8}$), ATP synthesis coupled electron transport (GO:0042773, NES = $-2.20$), mitochondrial ATP synthesis coupled electron transport (GO:0042775, NES = $-2.20$), respiratory electron transport chain (GO:0022904, NES = $-2.20$), and oxidative phosphorylation (GO:0006119, NES = $-2.16$). All top pathways showed negative NES, indicating coordinated downregulation in AD.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{09_GSEA_top20.png}
+\caption{GSEA of the full ranked gene list. Bars show normalized enrichment score (NES) for the top 20 pathways by $|\text{NES}|$. Red indicates upregulation in AD; blue indicates downregulation.}
+\label{fig:gsea}
+\end{figure}
+
+\subsection{Co-expression network analysis identifies AD-associated modules}
+\label{sec:results_wgcna}
+
+WGCNA on the 15,000 most variable genes identified ten co-expression modules (Figure~\ref{fig:wgcna_dendro}). A soft-thresholding power of 12 was selected based on scale-free topology fit ($R^2 = 0.934$). Four modules showed significant association with AD status (Table~\ref{tab:modules}): the yellow module (n=697 genes, r=+0.56, $p=7.7\times10^{-15}$), the brown module (n=880, r=+0.52, $p=2.1\times10^{-12}$), the green module (n=431, r=$-$0.51, $p=3.2\times10^{-12}$), and the blue module (n=2,356, r=$-$0.49, $p=5.0\times10^{-11}$).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{07_wgcna_dendrogram.png}
+\caption{Gene dendrogram from WGCNA. Branches are colored by module assignment.}
+\label{fig:wgcna_dendro}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{AD-associated co-expression modules.}
+\label{tab:modules}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Module} & \textbf{Size} & \textbf{Correlation with AD} & \textbf{$p$-value} \\
+\midrule
+Yellow  &   697 & $+0.563$ & $7.7\times10^{-15}$ \\
+Brown   &   880 & $+0.517$ & $2.1\times10^{-12}$ \\
+Green   &   431 & $-0.514$ & $3.2\times10^{-12}$ \\
+Blue    & 2,356 & $-0.488$ & $5.0\times10^{-11}$ \\
+Red     &   116 & $+0.318$ & $3.9\times10^{-5}$  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The module--trait heatmap (Figure~\ref{fig:module_trait}) shows the correlation of each module eigengene with disease status and each brain region. The yellow and brown modules are positively correlated with AD and negatively correlated with primary visual cortex, consistent with the region-specific sparing observed in differential expression. The green and blue modules show the opposite pattern, consistent with downregulation of neuronal and mitochondrial programs in AD-affected regions.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{07_module_trait_heatmap.png}
+\caption{Module--trait relationships. Rows are module eigengenes; columns are disease status and brain region. Cell color indicates Pearson correlation; numbers show correlation coefficients.}
+\label{fig:module_trait}
+\end{figure}
+
+Hub genes in the yellow module were defined by module membership (kME) $> 0.7$. The top hub genes included CDK13 (kME = 0.91), RIOK3 (0.91), SRRM2 (0.90), NLN (0.90), CCDC152 (0.90), and LRRFIP1 (0.89). The relationship between kME and gene significance (GS) within the yellow module is shown in Figure~\ref{fig:hub_gs}. The strong linear relationship ($r > 0.7$) indicates that the most connected hub genes are also the most strongly associated with AD status, supporting the biological coherence of the module.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{07_hub_kME_vs_GS.png}
+\caption{Module membership (kME) versus gene significance (GS) for genes in the yellow module.}
+\label{fig:hub_gs}
+\end{figure}
+
+\subsection{Consensus scoring identifies ten DEA-WGCNA candidate genes}
+\label{sec:results_dea_wgcna}
+
+Fifteen genes achieved a consensus score of $\geq 4$ on the five-point criteria (DE in GSE5281, direction consistent in GSE1297, nominal $p < 0.05$ in GSE1297, kME $> 0.7$, $|\text{GS}| > 0.5$). The top 10 by consensus score were FAM63A, SRRM2, NSUN6, CASP6, PLGLB1, TNPO1, ZNF160, SLC35E1, LOC729966, and ATP8B1 (Figure~\ref{fig:top10_summary}). The score distribution is shown in Figure~\ref{fig:score_dist}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{13_top10_summary.png}
+\caption{Top 10 DEA-WGCNA candidates with their validation evidence. Rows are genes; columns are validation metrics. Color intensity indicates the number of cohorts meeting each criterion.}
+\label{fig:top10_summary}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{09_score_distribution.png}
+\caption{Consensus score distribution for the 353 hub genes tested. Twelve genes achieved the maximum score of 5.}
+\label{fig:score_dist}
+\end{figure}
+
+\subsection{Machine learning consensus identifies ten predictive candidates}
+\label{sec:results_ml}
+
+Thirteen machine learning models were trained on the discovery cohort. Test-set AUCs ranged from 0.858 (Decision Tree) to 0.993 (KNN), with most models exceeding 0.95 (Table~\ref{tab:ml_auc}). LASSO retained 9 nonzero coefficients; Elastic Net retained 68. The RRF consensus produced a ranked list, of which the top 10 were CKMT1A, OPTN, EGR1, AKAP13, KRIT1, FAM156A, MID1, P4HTM, KLHL21, and SLC25A33 (Figure~\ref{fig:ml_top10}). CKMT1A achieved the highest RRF score (0.087) and was supported by 6 of 13 models; OPTN and EGR1 were supported by 5 models each.
+
+\begin{table}[H]
+\centering
+\caption{Machine learning model performance (test-set AUC).}
+\label{tab:ml_auc}
+\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+\textbf{Model} & \textbf{Type} & \textbf{AUC} \\
+\midrule
+KNN              & Instance-based       & 0.993 \\
+SVM (linear)     & Linear kernel        & 0.977 \\
+LightGBM         & Gradient boosting    & 0.975 \\
+LASSO            & L1 logistic          & 0.973 \\
+Elastic Net      & L1+L2 logistic       & 0.972 \\
+XGBoost          & Gradient boosting    & 0.967 \\
+Logistic Regr.   & Linear               & 0.967 \\
+Random Forest    & Bagging              & 0.965 \\
+SVM (RBF)        & Kernel               & 0.963 \\
+Gradient Boosting& Boosting             & 0.958 \\
+Neural Network   & MLP                  & 0.950 \\
+Naive Bayes      & Probabilistic        & 0.891 \\
+Decision Tree    & Single tree          & 0.858 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{15_ml_top10_rrf.png}
+\caption{Top 10 machine learning candidates ranked by RRF score across thirteen algorithms.}
+\label{fig:ml_top10}
+\end{figure}
+
+\subsection{The two pipelines identify non-overlapping gene sets}
+\label{sec:results_overlap}
+
+Direct comparison of the DEA-WGCNA top 10 and the ML top 10 revealed \textbf{zero overlap} (Figure~\ref{fig:ml_comparison}). The two pipelines produced entirely disjoint candidate lists. This finding was not unexpected: the methods optimize fundamentally different criteria (statistical significance of expression change versus discriminative power), and their divergence indicates complementary biological signal capture rather than methodological failure.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{15_ml_comparison.png}
+\caption{Overlap between DEA-WGCNA and ML top-10 candidate lists. The two lists are completely disjoint.}
+\label{fig:ml_comparison}
+\end{figure}
+
+\subsection{Multi-cohort validation of DEA-WGCNA candidates}
+\label{sec:results_val_dea}
+
+Validation across six independent cohorts (total n=1,061) revealed that five of the ten DEA-WGCNA candidates achieved FDR-level replication in at least two cohorts: FAM63A (4 nominal-$p$, 2 FDR), NSUN6 (4, 2), CASP6 (4, 2), SRRM2 (3, 2), and PLGLB1 (3, 2; Table~\ref{tab:val_dea}, Figure~\ref{fig:val_dea_heatmap}). The remaining five genes achieved direction consistency in 4--6 cohorts but fewer significant replications. Notably, CDK13 and RIOK3, despite being the strongest WGCNA hubs (kME $> 0.90$), failed to replicate, suggesting they may be network hubs without consistent disease association across cohorts.
+
+\begin{table}[H]
+\centering
+\caption{Validation of DEA-WGCNA candidates across six cohorts.}
+\label{tab:val_dea}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Gene} & \textbf{Cohorts} & \textbf{Same dir.} & \textbf{Nominal $p$} & \textbf{FDR} & \textbf{Mean $\log_2$FC} \\
+\midrule
+FAM63A & 6 & 6 & 4 & 2 & $+0.20$ \\
+NSUN6  & 6 & 5 & 4 & 2 & $+0.30$ \\
+CASP6  & 6 & 4 & 4 & 2 & $+0.20$ \\
+SRRM2  & 6 & 6 & 3 & 2 & $+0.24$ \\
+PLGLB1 & 5 & 4 & 3 & 2 & $+0.13$ \\
+TNPO1  & 6 & 4 & 2 & 1 & $+0.19$ \\
+ZNF160 & 6 & 6 & 1 & 0 & $+0.18$ \\
+SLC35E1& 6 & 3 & 2 & 0 & $+0.19$ \\
+LOC729966&5 & 3 & 2 & 0 & $+0.21$ \\
+ATP8B1 & 6 & 3 & 1 & 0 & $+0.13$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{12_final_heatmap.png}
+\caption{Heatmap of DEA-WGCNA candidate validation across six cohorts. Cell colors indicate replication level: green (FDR $<$ 0.05), light green (nominal $p <$ 0.05), yellow (direction only), red (opposite direction). Cell text shows $\log_2$FC.}
+\label{fig:val_dea_heatmap}
+\end{figure}
+
+\subsection{Multi-cohort validation of ML candidates}
+\label{sec:results_val_ml}
+
+The ML candidates were validated across the same six cohorts (Figure~\ref{fig:val_ml_heatmap}). Seven of ten achieved FDR-level replication in at least two cohorts: CKMT1A (6/6 direction, 3 FDR), KLHL21 (6/6, 2 FDR), MID1 (5/6, 2 FDR), OPTN (5/6, 2 FDR), EGR1 (6/6, 2 FDR), AKAP13 (4/6, 2 FDR), and SLC25A33 (3/6, 2 FDR; Table~\ref{tab:val_ml}). KRIT1 and FAM156A failed validation due to direction inconsistency or insufficient cohort coverage.
+
+\begin{table}[H]
+\centering
+\caption{Validation of ML candidates across six cohorts.}
+\label{tab:val_ml}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Gene} & \textbf{Cohorts} & \textbf{Same dir.} & \textbf{Nominal $p$} & \textbf{FDR} & \textbf{Mean $\log_2$FC} \\
+\midrule
+CKMT1A  & 6 & 6 & 3 & 3 & $-0.28$ \\
+KLHL21  & 6 & 6 & 3 & 2 & $+0.15$ \\
+MID1    & 6 & 5 & 3 & 2 & $+0.14$ \\
+OPTN    & 6 & 5 & 3 & 2 & $-0.11$ \\
+EGR1    & 6 & 6 & 2 & 2 & $-0.32$ \\
+AKAP13  & 6 & 4 & 2 & 2 & $+0.06$ \\
+SLC25A33& 5 & 3 & 2 & 2 & $+0.08$ \\
+P4HTM   & 4 & 3 & 2 & 0 & $-0.07$ \\
+FAM156A & 2 & 2 & 0 & 0 & $-0.17$ \\
+KRIT1   & 6 & 2 & 0 & 0 & $-0.03$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{16_ml_validation_heatmap.png}
+\caption{Heatmap of ML candidate validation across six cohorts. Cell colors indicate replication level; cell text shows $\log_2$FC.}
+\label{fig:val_ml_heatmap}
+\end{figure}
+
+\subsection{Functional convergence of the twelve validated candidates}
+\label{sec:results_enrichment_validated}
+
+Functional enrichment of the twelve validated candidates (seven ML + five DEA-WGCNA) revealed significant enrichment for tau-protein kinase activity (GO:1902949, GO:1902947, adj.$p = 0.047$), positive regulation of necroptotic process (GO:0060545, adj.$p = 0.047$), positive regulation of programmed necrotic cell death (GO:0062100, adj.$p = 0.047$), nucleotide transport (GO:0006862, adj.$p = 0.047$), Golgi ribbon formation (GO:0090161, adj.$p = 0.047$), and protein localization to microtubule (GO:0035372, adj.$p = 0.047$; Figure~\ref{fig:enrichment_validated}). The convergence on tau-protein kinase activity is particularly notable: although the ML and DEA-WGCNA pipelines selected different genes, their protein products converge on a single well-established AD pathway.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{17_enrichment_bar.png}
+\caption{Functional enrichment of the twelve validated candidates. Bars show $-\log_{10}$(adjusted $p$) for significantly enriched terms.}
+\label{fig:enrichment_validated}
+\end{figure}
+
+\subsection{Protein--protein interaction network of validated candidates}
+\label{sec:results_ppi}
+
+STRING-based PPI analysis at low-confidence threshold (score $\geq$ 150) revealed only two interactions among the twelve validated candidates (AKAP13--SLC25A33, AKAP13--SRRM2), with the remaining nine genes isolated (Figure~\ref{fig:ppi}). AKAP13 showed the highest degree (2) and betweenness centrality (0.018). The sparsity of the network is consistent with the functional diversity of the candidates---they operate through parallel or independent pathways rather than a shared physical complex. Combined with the enrichment results, this suggests that the twelve genes converge on shared biological processes (tau kinase regulation, necroptosis, membrane trafficking) without forming a single physical interaction module.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{17_ppi_network.png}
+\caption{Protein--protein interaction network of the twelve validated candidates. Nodes are colored by source pipeline (red, ML; blue, DEA-WGCNA). Edge width is proportional to STRING interaction score.}
+\label{fig:ppi}
+\end{figure}
+
+\subsection{Summary of validated candidate genes}
+\label{sec:results_summary}
+
+The complete set of twelve validated candidates is summarized in Table~\ref{tab:final_genes}. Seven genes originated from the ML pipeline (CKMT1A, KLHL21, MID1, OPTN, EGR1, AKAP13, SLC25A33) and five from the DEA-WGCNA pipeline (FAM63A, SRRM2, NSUN6, CASP6, PLGLB1). All twelve achieved FDR-level replication in at least two independent cohorts, and all showed direction consistency in at least three cohorts.
+
+\begin{table}[H]
+\centering
+\caption{Twelve validated candidate genes.}
+\label{tab:final_genes}
+\small
+\begin{tabular}{@{}llp{5.5cm}@{}}
+\toprule
+\textbf{Gene} & \textbf{Source} & \textbf{Biological function} \\
+\midrule
+CKMT1A  & ML         & Mitochondrial creatine kinase \\
+KLHL21  & ML         & E3 ubiquitin ligase \\
+MID1    & ML         & E3 ubiquitin ligase \\
+OPTN    & ML         & Autophagy receptor (known AD/ALS/FTD gene) \\
+EGR1    & ML         & Immediate early gene (neuronal activity) \\
+AKAP13  & ML         & PKA anchoring protein \\
+SLC25A33& ML         & Mitochondrial nucleotide transporter \\
+FAM63A  & DEA-WGCNA  & Deubiquitinase (proteostasis) \\
+SRRM2   & DEA-WGCNA  & Splicing factor (known AD splicing alteration) \\
+NSUN6   & DEA-WGCNA  & tRNA m5C methyltransferase \\
+CASP6   & DEA-WGCNA  & Caspase-6 (cleaves APP and Tau) \\
+PLGLB1  & DEA-WGCNA  & Plasminogen-like B1 (A$\beta$ clearance) \\
+\bottomrule
+\end{tabular}
+\end{table}

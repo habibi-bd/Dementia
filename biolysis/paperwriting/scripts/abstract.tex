@@ -1,0 +1,25 @@
+% =============================================================
+% abstract.tex
+% =============================================================
+
+\begin{abstract}
+\noindent
+\textbf{Background:} Alzheimer's disease (AD) is a complex neurodegenerative disorder with substantial transcriptomic heterogeneity across brain regions and cohorts. Single-dataset analyses frequently produce non-reproducible candidate gene lists. We implemented a dual-pipeline discovery framework combining differential expression and co-expression network analysis with a thirteen-algorithm machine learning consensus, followed by validation across six independent cohorts.
+
+\vspace{0.5em}
+\noindent
+\textbf{Methods:} Differential expression analysis (DEA) was performed using \texttt{limma} on GSE5281 (n=161, six brain regions), adjusting for brain region as a covariate. Weighted Gene Co-expression Network Analysis (WGCNA) identified AD-associated modules and hub genes. In parallel, thirteen machine learning algorithms (XGBoost, LightGBM, Random Forest, SVM-RBF, KNN, Naive Bayes, Decision Tree, Gradient Boosting, SVM-linear, LASSO, Elastic Net, Neural Network, Logistic Regression) were applied to the same dataset, with feature importance aggregated via Robust Rank Aggregation (RRF). Candidate genes from both pipelines were validated across six independent cohorts (GSE1297, GSE28146, GSE29378, GSE33000, GSE36980, GSE44770; total n=1,061). Replication was defined as consistent direction of effect with nominal p<0.05, and FDR-level replication as adjusted p<0.05.
+
+\vspace{0.5em}
+\noindent
+\textbf{Results:} DEA identified 9,006 differentially expressed genes (adj.P<0.05), with 1,303 exceeding $|\log_2\text{FC}|>1$. WGCNA revealed four AD-associated modules, with the yellow module (n=697 genes) showing the strongest correlation with disease status (r=0.56, p=7.7$\times$10$^{-15}$). Ten hub genes met consensus replication criteria, with five achieving FDR-level replication in at least two cohorts (FAM63A, SRRM2, NSUN6, CASP6, PLGLB1). The thirteen-algorithm ML consensus identified seven validated predictive genes (CKMT1A, KLHL21, MID1, OPTN, EGR1, AKAP13, SLC25A33). The two pipelines produced non-overlapping gene sets, indicating complementary biological axes. Functional enrichment of the twelve validated candidates revealed significant terms related to tau-protein kinase activity and programmed necrotic cell death (adj.P<0.05). Protein--protein interaction analysis showed sparse connectivity, consistent with functional diversity rather than a shared physical complex.
+
+\vspace{0.5em}
+\noindent
+\textbf{Conclusions:} We present a twelve-gene consensus signature for AD derived from dual-pipeline discovery and validated across six independent cohorts. The candidates span distinct biological processes including proteostasis, RNA splicing, apoptosis, mitochondrial function, and autophagy. The absence of overlap between analytical frameworks indicates that AD transcriptomic dysregulation operates across at least two distinguishable axes---a predictive/compositional axis and a regulatory/mechanistic axis---each captured by different analytical strategies.
+
+\vspace{0.5em}
+\noindent
+\textbf{Keywords:} Alzheimer's disease, transcriptomics, differential expression, WGCNA, machine learning, multi-cohort validation, candidate genes
+
+\end{abstract}
