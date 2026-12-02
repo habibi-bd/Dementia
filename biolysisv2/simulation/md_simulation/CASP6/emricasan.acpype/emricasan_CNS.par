@@ -1,0 +1,132 @@
+Remarks emricasan_CNS.par created by acpype (v: 2026.11.25) on Tue Dec  1 01:46:38 2026
+
+set echo=false end
+
+{ Bonds: atomType1 atomType2 kb r0 }
+BOND   nu_   hn_    472.5   1.0137
+BOND   cd_   h4_    367.3   1.0818
+BOND   cc_   h4_    368.7   1.0809
+BOND   ca_   ha_    360.7   1.0860
+BOND   c3_   hc_    345.2   1.0962
+BOND   c3_   h1_    344.2   1.0969
+BOND   na_   cd_    332.4   1.3830
+BOND   nu_   cd_    346.2   1.3711
+BOND   nu_   ca_    319.9   1.3944
+BOND   nc_   cc_    356.0   1.3629
+BOND   nc_   cd_    417.8   1.3171
+BOND   cd_   cd_    321.5   1.4279
+BOND   cc_   cd_    386.2   1.3730
+BOND   cc_   ca_    296.5   1.4528
+BOND   ca_   ca_    354.2   1.3986
+BOND   ca_   c3_    243.9   1.5147
+BOND   ca_   os_    343.3   1.3688
+BOND   os_   c3_    282.3   1.4273
+
+{ Angles: aType1 aType2 aType3 kt t0 }
+ANGLe   na_   cd_   h4_     48.1   120.17
+ANGLe   nc_   cc_   h4_     48.5   120.76
+ANGLe   cd_   nu_   hn_     58.5   113.84
+ANGLe   cc_   cd_   h4_     44.2   127.64
+ANGLe   cd_   cc_   h4_     44.0   129.11
+ANGLe   ca_   ca_   ha_     44.9   119.88
+ANGLe   ca_   c3_   hc_     43.6   110.63
+ANGLe   ca_   nu_   hn_     57.5   114.73
+ANGLe   os_   c3_   h1_     56.2   110.34
+ANGLe   hc_   c3_   hc_     35.8   107.73
+ANGLe   h1_   c3_   h1_     35.6   108.55
+ANGLe   na_   cd_   cc_     72.0   108.99
+ANGLe   na_   cd_   nc_     76.5   113.02
+ANGLe   na_   cd_   cd_     67.8   118.02
+ANGLe   nu_   cd_   nc_     74.8   119.32
+ANGLe   nu_   cd_   cd_     67.5   120.05
+ANGLe   nu_   ca_   ca_     67.5   120.74
+ANGLe   nc_   cc_   cd_     69.7   117.99
+ANGLe   nc_   cc_   ca_     66.9   120.32
+ANGLe   nc_   cd_   cd_     68.5   120.70
+ANGLe   cd_   na_   cd_     82.8   110.90
+ANGLe   cd_   nc_   cc_     86.1   109.15
+ANGLe   cd_   nu_   ca_     76.6   129.70
+ANGLe   cc_   ca_   ca_     62.2   120.91
+ANGLe   cd_   cc_   ca_     64.0   116.03
+ANGLe   ca_   ca_   ca_     63.7   120.02
+ANGLe   ca_   ca_   c3_     60.7   120.83
+ANGLe   ca_   ca_   os_     79.0   119.11
+ANGLe   ca_   os_   c3_     88.3   118.39
+
+{ Proper Dihedrals: aType1 aType2 aType3 aType4 kt period phase }
+DIHEdral   ca_   ca_   os_   c3_           1.660    2   180.00
+DIHEdral   ca_   ca_   c3_   hc_           0.000    0     0.00
+DIHEdral   na_   cd_   cc_   h4_           4.000    2   180.00
+DIHEdral   cd_   cd_   nu_   ca_           1.050    2   180.00
+DIHEdral   ca_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   cd_   cd_   nc_   cc_           4.750    2   180.00
+DIHEdral   h4_   cd_   cc_   h4_           4.000    2   180.00
+DIHEdral   ca_   ca_   ca_   c3_           3.625    2   180.00
+DIHEdral   cd_   nc_   cc_   h4_           4.750    2   180.00
+DIHEdral   c3_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   ha_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   os_   ca_   ca_   os_           3.625    2   180.00
+DIHEdral   cd_   cd_   nu_   hn_           1.050    2   180.00
+DIHEdral   nc_   cd_   nu_   hn_           1.050    2   180.00
+DIHEdral   ca_   ca_   ca_   ca_           3.625    2   180.00
+DIHEdral   na_   cd_   cc_   ca_           4.000    2   180.00
+DIHEdral   nu_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   cd_   nc_   cc_   ca_           4.750    2   180.00
+DIHEdral   nu_   cd_   cd_   nc_           4.000    2   180.00
+DIHEdral   nc_   cd_   nu_   ca_           1.050    2   180.00
+DIHEdral   cd_   na_   cd_   nc_           1.700    2   180.00
+DIHEdral   cd_   na_   cd_   cc_           1.700    2   180.00
+DIHEdral   na_   cd_   nc_   cc_           4.750    2   180.00
+DIHEdral   ca_   ca_   ca_   os_           3.625    2   180.00
+DIHEdral   nc_   cc_   cd_   h4_           4.000    2   180.00
+DIHEdral   cd_   cc_   ca_   ca_           0.585    2   180.00
+DIHEdral   nu_   cd_   nc_   cc_           4.750    2   180.00
+DIHEdral   cd_   na_   cd_   cd_           1.700    2   180.00
+DIHEdral   na_   cd_   cd_   nc_           4.000    2   180.00
+DIHEdral   cd_   nc_   cc_   cd_           4.750    2   180.00
+DIHEdral   ca_   os_   c3_   h1_           0.383    3     0.00
+DIHEdral   os_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   na_   cd_   cc_   nc_           4.000    2   180.00
+DIHEdral   nc_   cd_   cd_   nc_           4.000    2   180.00
+DIHEdral   nu_   ca_   ca_   ca_           3.625    2   180.00
+DIHEdral   nc_   cc_   ca_   ca_  MULT 3   0.820    1   180.00
+                                           1.000    2   180.00
+                                           0.750    3   180.00
+DIHEdral   cc_   ca_   ca_   ca_           3.625    2   180.00
+DIHEdral   na_   cd_   cd_   nu_           4.000    2   180.00
+DIHEdral   ca_   ca_   nu_   hn_           1.050    2   180.00
+DIHEdral   cc_   ca_   ca_   ha_           3.625    2   180.00
+DIHEdral   cd_   na_   cd_   h4_           1.700    2   180.00
+DIHEdral   ca_   cc_   cd_   h4_           4.000    2   180.00
+DIHEdral   cd_   nu_   ca_   ca_           1.050    2   180.00
+
+{ Improper Dihedrals: aType1 aType2 aType3 aType4 kt period phase }
+IMPRoper   cd_   na_   cd_   cd_           1.1    2   180.00
+IMPRoper   cd_   na_   cd_   nc_          10.5    2   180.00
+IMPRoper   ca_   ca_   ca_   ha_           1.1    2   180.00
+IMPRoper   ca_   ca_   ca_   nu_          10.5    2   180.00
+IMPRoper   ca_   ca_   ca_   os_          10.5    2   180.00
+IMPRoper   cd_   h4_   cc_   nc_          10.5    2   180.00
+IMPRoper   ca_   cd_   nu_   hn_           1.1    2   180.00
+IMPRoper   ca_   ca_   ca_   cc_           1.1    2   180.00
+IMPRoper   cd_   nc_   cd_   nu_          10.5    2   180.00
+IMPRoper   ca_   cd_   cc_   nc_          10.5    2   180.00
+IMPRoper   ca_   ca_   ca_   c3_           1.1    2   180.00
+IMPRoper   na_   cd_   h4_   cc_          10.5    2   180.00
+
+{ Nonbonded: Type Emin sigma; (1-4): Emin/2 sigma }
+NONBonded   na_    0.204200    3.205810    0.102100    3.205810
+NONBonded   nu_    0.154500    3.279042    0.077250    3.279042
+NONBonded   nc_    0.094100    3.384168    0.047050    3.384168
+NONBonded   cd_    0.098800    3.315212    0.049400    3.315212
+NONBonded   cc_    0.098800    3.315212    0.049400    3.315212
+NONBonded   ca_    0.098800    3.315212    0.049400    3.315212
+NONBonded   c3_    0.107800    3.397710    0.053900    3.397710
+NONBonded   os_    0.072600    3.156098    0.036300    3.156098
+NONBonded   hn_    0.010000    1.106496    0.005000    1.106496
+NONBonded   h4_    0.016100    2.536389    0.008050    2.536389
+NONBonded   ha_    0.016100    2.625479    0.008050    2.625479
+NONBonded   hc_    0.020800    2.600177    0.010400    2.600177
+NONBonded   h1_    0.020800    2.421997    0.010400    2.421997
+
+set echo=true end

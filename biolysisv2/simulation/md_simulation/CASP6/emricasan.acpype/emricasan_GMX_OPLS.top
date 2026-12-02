@@ -1,0 +1,19 @@
+; emricasan_GMX_OPLS.top created by acpype (v: 2026.11.25) on Tue Dec  1 01:46:38 2026
+
+; Include forcefield parameters
+#include "ffoplsaa.itp"
+
+; Include emricasan_GMX.itp topology
+#include "emricasan_GMX.itp"
+
+; Ligand position restraints
+#ifdef POSRES_LIG
+#include "posre_emricasan.itp"
+#endif
+
+[ system ]
+ emricasan
+
+[ molecules ]
+; Compound        nmols
+ emricasan        1     

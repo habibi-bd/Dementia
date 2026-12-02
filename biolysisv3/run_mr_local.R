@@ -137,7 +137,7 @@ for (gene_name in names(GENE_MAP)) {
   
   # Save scatter plot
   p1 <- mr_scatter_plot(res, dat)
-  ggsave(file.path(OUTPUT_DIR, paste0(gene_name, "_MR_scatter.png")),
+  ggsave(file.path(OUTPUT_DIR, paste0(gene_name, "_MR2_scatter.png")),
          p1[[1]], width = 6, height = 5, dpi = 300)
 }
 

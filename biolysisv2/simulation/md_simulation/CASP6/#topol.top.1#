@@ -1,0 +1,16 @@
+;
+;	File 'topol.top' was generated
+;	By user: unknown (1000)
+;	On host: DESKTOP-6RCI958
+;	At date: Tue Dec  1 01:45:03 2026
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	              :-) GROMACS - gmx pdb2gmx, 2026.3-conda_forge (-:
+;	
+;	Executable:   /home/bioinfo/miniconda3/bin.AVX2_256/gmx
+;	Data prefix:  /home/bioinfo/miniconda3
+;	Working dir:  /mnt/d/Alzheimer/biolysisv2/simulation/md_simulation/CASP6
+;	Command line:
+;	  gmx pdb2gmx -f CASP6_protein.pdb -o protein.gro -water tip3p -ff amber

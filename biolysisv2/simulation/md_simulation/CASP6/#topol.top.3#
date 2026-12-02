@@ -1,0 +1,55 @@
+;
+;	File 'topol.top' was generated
+;	By user: unknown (1000)
+;	On host: DESKTOP-6RCI958
+;	At date: Tue Dec  1 01:45:59 2026
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	              :-) GROMACS - gmx pdb2gmx, 2026.3-conda_forge (-:
+;	
+;	Executable:   /home/bioinfo/miniconda3/bin.AVX2_256/gmx
+;	Data prefix:  /home/bioinfo/miniconda3
+;	Working dir:  /mnt/d/Alzheimer/biolysisv2/simulation/md_simulation/CASP6
+;	Command line:
+;	  gmx pdb2gmx -f CASP6_fixed.pdb -o protein.gro -water tip3p -ff amber99sb-ildn -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+; Include forcefield parameters
+#include "amber99sb-ildn.ff/forcefield.itp"
+#include "emricasan_atomtypes.itp"
+
+; Include chain topologies
+#include "topol_Protein_chain_A.itp"
+#include "topol_Protein_chain_B.itp"
+
+#include "emricasan_mol.itp"
+#ifdef POSRES
+#include "emricasan.acpype/posre_emricasan.itp"
+#endif
+
+; Include water topology
+#include "amber99sb-ildn.ff/tip3p.itp"
+
+#ifdef POSRES_WATER
+; Position restraint for each water oxygen
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1       1000       1000       1000
+#endif
+
+; Include topology for ions
+#include "amber99sb-ildn.ff/ions.itp"
+
+[ system ]
+; Name
+Protein in water
+
+[ molecules ]
+; Compound        #mols
+Protein_chain_A     1
+Protein_chain_B     1
+emricasan           1
+SOL             14784
